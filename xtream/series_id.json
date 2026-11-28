@@ -34640,8 +34640,8 @@
   "6810": {
     "name": "Pokemon Horizons: the Series (2023) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 158,
-    "last_modified": 1795688972
+    "last_episode": 159,
+    "last_modified": 1795872224
   },
   "6811": {
     "name": "Ranma 1/2 Season 3 (2026) İNGİLİZCE",
@@ -34772,8 +34772,8 @@
   "6832": {
     "name": "The Vermilion Mask (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 7,
-    "last_modified": 1795688972
+    "last_episode": 8,
+    "last_modified": 1795872224
   },
   "6833": {
     "name": "The World’S Strongest Witch (2026) İNGİLİZCE",
@@ -47168,8 +47168,8 @@
   "8928": {
     "name": "Ghost Meets Gal! (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1795688972
+    "last_episode": 10,
+    "last_modified": 1795872224
   },
   "8929": {
     "name": "Newlyweds (2026)",
@@ -47192,8 +47192,8 @@
   "8932": {
     "name": "Shadows of the Ten Ninja (2026)",
     "last_season": 1,
-    "last_episode": 5,
-    "last_modified": 1795688972
+    "last_episode": 6,
+    "last_modified": 1795872224
   },
   "8933": {
     "name": "Third Person (2026)",
@@ -57910,5 +57910,11 @@
     "last_season": 1,
     "last_episode": 9,
     "last_modified": 1795857783
+  },
+  "11590": {
+    "name": "Dokuzdan Altiya (2026)",
+    "last_season": 1,
+    "last_episode": 2,
+    "last_modified": 1795872224
   }
 }
