@@ -2188,6 +2188,7 @@
     {"name": "BLACK CORAL", "year": "2026"},
     {"name": "LOVE DESTINY", "year": "2026"},
     {"name": "LOVE ME TO HURT ME", "year": "2026"},
+    {"name": "MY BOSS I LOVE YOU", "year": "2026"},
     {"name": "PLS LOVE", "year": "2026"},
     {"name": "THE LAST LOCK OF LOVE", "year": "2026"},
     {"name": "TREASURE LOVERS", "year": "2026"}
@@ -8132,6 +8133,7 @@
     {"name": "SUNSET IN WINTER", "year": "2026"},
     {"name": "THARNTYPE: THE SERIES", "year": "2019"},
     {"name": "THE CROW CLUB", "year": "2026"},
+    {"name": "THE GRIM LOVER", "year": "2026"},
     {"name": "THE HIDDEN SHADOW", "year": "2026"},
     {"name": "THE HIDDEN SHADOWS", "year": "2026"}
   ],
@@ -9524,6 +9526,7 @@
     {"name": "AS PROMISED", "year": "2026"},
     {"name": "BESTIES’ COMING FORTUNE", "year": "2026"},
     {"name": "BIONIC TRACE", "year": "2026"},
+    {"name": "BLACK REALM", "year": "2026"},
     {"name": "BLOSSOMS OF POWER", "year": "2026"},
     {"name": "BLOSSOMS SHANGHAI", "year": "2023"},
     {"name": "BRAVING THE FAMINE WITH MY WIFE", "year": "2026"},
@@ -9557,6 +9560,7 @@
     {"name": "REVENGE FROM A WIFE", "year": "2026"},
     {"name": "RISE OF THE UNDERDOG", "year": "2026"},
     {"name": "RISING JUSTICE", "year": "2026"},
+    {"name": "RISING TURBULENCE", "year": "2026"},
     {"name": "RUN AWAY", "year": "2026"},
     {"name": "SEE YOU LATER… MAYBE", "year": "2026"},
     {"name": "SLUMBERING WITH WOLVES", "year": "2026"},
@@ -10035,6 +10039,9 @@
   "TVB DİZİLERİ": [
     {"name": "MISFORTUNE", "year": "2023"},
     {"name": "THE FORGOTTEN VALLEY", "year": "2022"}
+  ],
+  "TVBS DİZİLERİ": [
+    {"name": "STORY STARTS FROM BED", "year": "2026"}
   ],
   "TVE DİZİLERİ": [
     {"name": "FUGITIVA", "year": "2018"}
