@@ -6854,8 +6854,8 @@
   "2147": {
     "name": "The Gilded Age (2022)",
     "last_season": 4,
-    "last_episode": 4,
-    "last_modified": 1795688972
+    "last_episode": 5,
+    "last_modified": 1796059382
   },
   "2148": {
     "name": "The Good Mothers (2023)",
@@ -7598,8 +7598,8 @@
   "2271": {
     "name": "Tracker (2024)",
     "last_season": 4,
-    "last_episode": 7,
-    "last_modified": 1795688972
+    "last_episode": 8,
+    "last_modified": 1796059382
   },
   "2272": {
     "name": "Transatlantik (2023)",
@@ -34694,8 +34694,8 @@
   "6819": {
     "name": "So What'S Wrong With Getting Reborn As A Goblin? (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 8,
-    "last_modified": 1795688972
+    "last_episode": 9,
+    "last_modified": 1796059382
   },
   "6820": {
     "name": "Super Psychic Policeman Chojo (2026) İNGİLİZCE",
@@ -41396,8 +41396,8 @@
   "7963": {
     "name": "Where the Sun Always Shines (2025)",
     "last_season": 2,
-    "last_episode": 3,
-    "last_modified": 1795688972
+    "last_episode": 4,
+    "last_modified": 1796059382
   },
   "7964": {
     "name": "Trespasses (2025)",
@@ -47420,8 +47420,8 @@
   "8971": {
     "name": "The Galway Bay Murders (2026)",
     "last_season": 1,
-    "last_episode": 3,
-    "last_modified": 1795688972
+    "last_episode": 4,
+    "last_modified": 1796059382
   },
   "8972": {
     "name": "Psyren (2026) İNGİLİZCE",
@@ -50168,8 +50168,8 @@
   "9433": {
     "name": "The Countess of Monte Cristo (2026)",
     "last_season": 1,
-    "last_episode": 4,
-    "last_modified": 1795688972
+    "last_episode": 6,
+    "last_modified": 1796059382
   },
   "9434": {
     "name": "Sixth Sense: B-Side (2026)",
@@ -57952,5 +57952,17 @@
     "last_season": 1,
     "last_episode": 4,
     "last_modified": 1796016182
+  },
+  "11837": {
+    "name": "The Boy Who Stole Billions? (2026)",
+    "last_season": 1,
+    "last_episode": 3,
+    "last_modified": 1796059382
+  },
+  "11838": {
+    "name": "Livatino (2026)",
+    "last_season": 1,
+    "last_episode": 4,
+    "last_modified": 1796059382
   }
 }
