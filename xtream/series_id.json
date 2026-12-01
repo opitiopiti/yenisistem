@@ -34478,8 +34478,8 @@
   "6783": {
     "name": "Dark Machine: the Animation (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 7,
-    "last_modified": 1795688972
+    "last_episode": 8,
+    "last_modified": 1796160172
   },
   "6784": {
     "name": "Detective Conan (1996) İNGİLİZCE",
@@ -34658,8 +34658,8 @@
   "6813": {
     "name": "Red River (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 21,
-    "last_modified": 1795688972
+    "last_episode": 22,
+    "last_modified": 1796160172
   },
   "6814": {
     "name": "Reincarnated As A Sword 2Nd Season (2026) İNGİLİZCE",
@@ -57950,11 +57950,11 @@
   "11756": {
     "name": "The Melody of Love (2026)",
     "last_season": 1,
-    "last_episode": 6,
-    "last_modified": 1796102604
+    "last_episode": 7,
+    "last_modified": 1796160172
   },
   "11837": {
-    "name": "The Boy Who Stole Billions? (2026)",
+    "name": "The Boy Who Stole Billions (2026)",
     "last_season": 1,
     "last_episode": 3,
     "last_modified": 1796059382
@@ -57988,5 +57988,11 @@
     "last_season": 1,
     "last_episode": 5,
     "last_modified": 1796145805
+  },
+  "12163": {
+    "name": "Trinity (2026)",
+    "last_season": 1,
+    "last_episode": 7,
+    "last_modified": 1796160172
   }
 }
