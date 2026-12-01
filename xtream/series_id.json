@@ -34592,8 +34592,8 @@
   "6802": {
     "name": "Magical Sisters Lulutto Lilly: Part II (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 8,
-    "last_modified": 1795688972
+    "last_episode": 9,
+    "last_modified": 1796131390
   },
   "6803": {
     "name": "Magic Knight Rayearth (2026) (2026) İNGİLİZCE",
@@ -35072,8 +35072,8 @@
   "6884": {
     "name": "Son Masa (2026)",
     "last_season": 1,
-    "last_episode": 10,
-    "last_modified": 1795688972
+    "last_episode": 12,
+    "last_modified": 1796131390
   },
   "6885": {
     "name": "Rüzgarın Hikayesi (2026) TR",
@@ -48350,8 +48350,8 @@
   "9127": {
     "name": "Uzak Şehır (2024) TR",
     "last_season": 3,
-    "last_episode": 74,
-    "last_modified": 1795688972
+    "last_episode": 75,
+    "last_modified": 1796131390
   },
   "9128": {
     "name": "Deha (2024) TR",
@@ -57970,5 +57970,17 @@
     "last_season": 1,
     "last_episode": 29,
     "last_modified": 1796102604
+  },
+  "12000": {
+    "name": "Crash (2024)",
+    "last_season": 2,
+    "last_episode": 5,
+    "last_modified": 1796131390
+  },
+  "12001": {
+    "name": "Legal Beat (2026)",
+    "last_season": 1,
+    "last_episode": 9,
+    "last_modified": 1796131390
   }
 }
