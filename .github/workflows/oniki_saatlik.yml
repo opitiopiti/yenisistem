@@ -1,4 +1,4 @@
-name: GÜNLÜK BİR DEFA XTREAM
+name: 12 Saatlik M3U Sistemi
 
 on:
   workflow_dispatch:
