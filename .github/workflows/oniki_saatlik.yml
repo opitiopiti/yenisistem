@@ -14,10 +14,9 @@ jobs:
       - name: VPS M3U GET İstekleri Gönder
         shell: bash
         env:
-          GUNLUK_M3U_LINK_DIZI: ${{ secrets.GUNLUK_M3U_LINK_DIZI }}
-          GUNLUK_M3U_LINK_DIZI1: ${{ secrets.GUNLUK_M3U_LINK_DIZI1 }}
-          GUNLUK_M3U_LINK_DIZI2: ${{ secrets.GUNLUK_M3U_LINK_DIZI2 }}
-          GUNLUK_M3U_LINK_FILM: ${{ secrets.GUNLUK_M3U_LINK_FILM }}
+          ONIKI_SAATLIK_M3U_LINK_DIZI_1: ${{ secrets.ONIKI_SAATLIK_M3U_LINK_DIZI_1 }}
+          ONIKI_SAATLIK_M3U_LINK_DIZI_2: ${{ secrets.ONIKI_SAATLIK_M3U_LINK_DIZI_2 }}
+          ONIKI_SAATLIK_M3U_LINK_FILM_1: ${{ secrets.ONIKI_SAATLIK_M3U_LINK_FILM_1 }}
         run: |
           python3 - <<'PY'
           import os
@@ -26,10 +25,9 @@ jobs:
           import urllib.error
 
           links = {
-              "Dizi": os.environ.get("GUNLUK_M3U_LINK_DIZI", "").strip(),
-              "Dizi1": os.environ.get("GUNLUK_M3U_LINK_DIZI1", "").strip(),
-              "Dizi2": os.environ.get("GUNLUK_M3U_LINK_DIZI2", "").strip(),
-              "Film": os.environ.get("GUNLUK_M3U_LINK_FILM", "").strip()
+              "Dizi": os.environ.get("ONIKI_SAATLIK_M3U_LINK_DIZI_1", "").strip(),
+              "Dizi1": os.environ.get("ONIKI_SAATLIK_M3U_LINK_DIZI_2", "").strip(),
+              "Film": os.environ.get("ONIKI_SAATLIK_M3U_LINK_FILM_1", "").strip()
           }
 
           errors = []
