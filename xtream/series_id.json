@@ -1418,8 +1418,8 @@
   "1238": {
     "name": "CIA (2026)",
     "last_season": 2,
-    "last_episode": 7,
-    "last_modified": 1795688972
+    "last_episode": 8,
+    "last_modified": 1796174602
   },
   "1239": {
     "name": "Cadde Cadde İstanbul (2021) TR",
@@ -38960,8 +38960,8 @@
   "7556": {
     "name": "Anne Yarisi (2026)",
     "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1795688972
+    "last_episode": 10,
+    "last_modified": 1796174602
   },
   "7557": {
     "name": "Tuzlu Kahve (2026) TR",
@@ -50294,8 +50294,8 @@
   "9454": {
     "name": "Devil'S Crest (2026)",
     "last_season": 1,
-    "last_episode": 4,
-    "last_modified": 1795688972
+    "last_episode": 5,
+    "last_modified": 1796174602
   },
   "9455": {
     "name": "Percy Jackson ve Olimposlular (2023)",
@@ -57994,5 +57994,17 @@
     "last_season": 1,
     "last_episode": 7,
     "last_modified": 1796160172
+  },
+  "12244": {
+    "name": "Susuz Yaz (2026)",
+    "last_season": 1,
+    "last_episode": 1,
+    "last_modified": 1796174602
+  },
+  "12245": {
+    "name": "Asirlik Gece (2026)",
+    "last_season": 1,
+    "last_episode": 15,
+    "last_modified": 1796174602
   }
 }
