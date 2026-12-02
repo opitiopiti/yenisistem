@@ -1,4 +1,4 @@
-name: FULL XTREAM SISTEMI
+name: Xtream Oluşturma Sistemi
 
 on:
   workflow_dispatch:
