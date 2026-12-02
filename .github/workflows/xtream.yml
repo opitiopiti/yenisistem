@@ -171,7 +171,7 @@ jobs:
       - name: VPS M3U GET İsteği Gönder
         shell: bash
         env:
-          DAILY_M3U_LINK_DIZI: ${{ secrets.DAILY_M3U_LINK_DIZI }}
+          DORT_SAATLIK_M3U_LINK_1: ${{ secrets.DORT_SAATLIK_M3U_LINK_1 }}
         run: |
           python3 - <<'PY'
           import os
@@ -179,10 +179,10 @@ jobs:
           import urllib.request
           import urllib.error
 
-          url = os.environ.get("DAILY_M3U_LINK_DIZI", "").strip()
+          url = os.environ.get("DORT_SAATLIK_M3U_LINK_1", "").strip()
 
           if not url.startswith(("http://", "https://")):
-              sys.exit("HATA: DAILY_M3U_LINK_DIZI geçersiz veya boş!")
+              sys.exit("HATA: DORT_SAATLIK_M3U_LINK_1 geçersiz veya boş!")
 
           try:
               request = urllib.request.Request(
