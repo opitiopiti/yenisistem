@@ -34532,8 +34532,8 @@
   "6792": {
     "name": "Fx Fighter Kurumi-Chan (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1795699380
+    "last_episode": 10,
+    "last_modified": 1796304307
   },
   "6793": {
     "name": "Gensou Suikoden (2026) İNGİLİZCE",
@@ -58294,5 +58294,11 @@
     "last_season": 1,
     "last_episode": 2,
     "last_modified": 1796289871
+  },
+  "12771": {
+    "name": "Pride and Prejudice (2026)",
+    "last_season": 1,
+    "last_episode": 6,
+    "last_modified": 1796304307
   }
 }
