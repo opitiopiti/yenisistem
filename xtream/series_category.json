@@ -62,7 +62,8 @@
     {"name": "OBSESS", "year": "2026"},
     {"name": "THE GLADES", "year": "2010"},
     {"name": "THE RETURNED", "year": "2012"},
-    {"name": "THE RETURNED", "year": "2015"}
+    {"name": "THE RETURNED", "year": "2015"},
+    {"name": "UNFORGETTABLE", "year": "2011"}
   ],
   "ABC DİZİLERİ": [
     {"name": "4 EVER", "year": "2023"},
@@ -417,6 +418,7 @@
     {"name": "EL PRESIDENTE", "year": "2020"},
     {"name": "ELLE", "year": "1995"},
     {"name": "ELLE", "year": "2026"},
+    {"name": "EN BÜYÜK BENIM", "year": "2026"},
     {"name": "EN BÜYÜK BENİM", "year": "2026"},
     {"name": "EN FIN", "year": "2024"},
     {"name": "ERASED", "year": "2017"},
@@ -1298,6 +1300,7 @@
     {"name": "MESSI MEETS AMERICA", "year": "2023"},
     {"name": "MESSI’S WORLD CUP: THE RISE OF A LEGEND", "year": "2024"},
     {"name": "MIDNIGHT FAMILY", "year": "2024"},
+    {"name": "MONARCH: CANAVARLARIN MIRASI", "year": "2023"},
     {"name": "MONARCH: CANAVARLARIN MİRASI", "year": "2023"},
     {"name": "MONARCH: LEGACY OF MONSTERS", "year": "2023"},
     {"name": "MONSTER FACTORY", "year": "2023"},
@@ -1879,6 +1882,9 @@
     {"name": "İYI BIR KIZIN CINAYET REHBERI", "year": "2024"},
     {"name": "İYİ BİR KIZIN CİNAYET REHBERİ", "year": "2024"}
   ],
+  "BBC EARTH DİZİLERİ": [
+    {"name": "YERYÜZÜ", "year": "2006"}
+  ],
   "BEIJING TV DİZİLERİ": [
     {"name": "NEW WORLD", "year": "2021"},
     {"name": "THE MESSAGE", "year": "2006"}
@@ -1951,6 +1957,7 @@
     {"name": "KIYMA", "year": "2022"},
     {"name": "MAGARSUS", "year": "2023"},
     {"name": "META AŞK", "year": "2022"},
+    {"name": "OPERASYON", "year": "2021"},
     {"name": "PRENS", "year": "2023"},
     {"name": "SAHIPLI", "year": "2017"},
     {"name": "SAKLI", "year": "2021"},
@@ -1980,6 +1987,7 @@
     {"name": "LYNLEY", "year": "2025"},
     {"name": "MAGPIE MURDERS", "year": "2022"},
     {"name": "PROTECTION", "year": "2024"},
+    {"name": "SAKSAĞAN CINAYETLERI", "year": "2022"},
     {"name": "SAKSAĞAN CİNAYETLERİ", "year": "2022"},
     {"name": "THE BEAST MUST DIE", "year": "2021"},
     {"name": "THE BLETCHLEY CIRCLE: SAN FRANCISCO", "year": "2018"},
@@ -2249,6 +2257,7 @@
     {"name": "PUSHERS", "year": "2025"},
     {"name": "QUEENIE", "year": "2024"},
     {"name": "SCREW", "year": "2022"},
+    {"name": "SECRET AMAZON: INTO THE WILD", "year": "2024"},
     {"name": "SKINS", "year": "2007"},
     {"name": "SOMEWHERE BOY", "year": "2022"},
     {"name": "SPACED", "year": "1999"},
@@ -2455,6 +2464,7 @@
     {"name": "JEFFREY EPSTEIN’I KIM ÖLDÜRDÜ?", "year": "2020"},
     {"name": "JOHNNY VE AMBER DAVASI", "year": "2021"},
     {"name": "JOHNNY VS AMBER", "year": "2021"},
+    {"name": "KAMYONET HANEDANI", "year": "2025"},
     {"name": "KARANLIK ARZULAR", "year": "2014"},
     {"name": "KLONDIKE", "year": "2014"},
     {"name": "NACH", "year": "2021"},
@@ -2471,6 +2481,7 @@
   "DISNEY+ DİZİLERİ": [
     {"name": "101 DALMATIAN STREET", "year": "2019"},
     {"name": "20/20 BRITAIN’S MOST NOTORIOUS CRIME INVESTIGATIONS", "year": "2026"},
+    {"name": "7/24: AMSTERDAM TREN İSTASYONU", "year": "2025"},
     {"name": "A REAL BUG'S LIFE", "year": "2024"},
     {"name": "A REAL BUG’S LIFE", "year": "2024"},
     {"name": "A SHOP FOR KILLERS", "year": "2024"},
@@ -2492,6 +2503,7 @@
     {"name": "ARABALAR YOLLARDA", "year": "2022"},
     {"name": "ARAYIŞ", "year": "2023"},
     {"name": "ARE YOU SURE?!", "year": "2024"},
+    {"name": "AY ŞÖVALYESI", "year": "2022"},
     {"name": "AY ŞÖVALYESİ", "year": "2022"},
     {"name": "AYLA & THE MIRRORS", "year": "2024"},
     {"name": "AŞKI HATIRLA", "year": "2025"},
@@ -2567,6 +2579,7 @@
     {"name": "EVERYTHING IS FINE", "year": "2023"},
     {"name": "EXTRAORDINARY", "year": "2023"},
     {"name": "EYES OF WAKANDA", "year": "2025"},
+    {"name": "FALCON VE KIŞ ASKERI", "year": "2021"},
     {"name": "FALCON VE KIŞ ASKERİ", "year": "2021"},
     {"name": "FARM REBELLION", "year": "2023"},
     {"name": "FEARLESS: THE INSIDE STORY OF THE AFLW", "year": "2022"},
@@ -2618,6 +2631,7 @@
     {"name": "KIM POSSIBLE", "year": "2002"},
     {"name": "KISS SIXTH SENSE", "year": "2022"},
     {"name": "KIZAZI MOTO: GENERATION FIRE", "year": "2023"},
+    {"name": "KONUŞANLAR - DISNEY+", "year": "2025"},
     {"name": "L-POP", "year": "2023"},
     {"name": "LA MÁQUINA", "year": "2024"},
     {"name": "LA SUERTE", "year": "2025"},
@@ -2638,6 +2652,7 @@
     {"name": "LIMITLESS WITH CHRIS HEMSWORTH", "year": "2022"},
     {"name": "LIV AND MADDIE", "year": "2013"},
     {"name": "LOCKER DIARIES: DESCENDANTS", "year": "2026"},
+    {"name": "LOCKER DIARIES: ZOMBIES", "year": "2026"},
     {"name": "LOKI", "year": "2021"},
     {"name": "LOST MAN FOUND", "year": "2022"},
     {"name": "LOW LIFE", "year": "2025"},
@@ -2745,6 +2760,7 @@
     {"name": "SULPHUR SPRİNGS SIRLARI", "year": "2021"},
     {"name": "SUMO DO, SUMO DON’T", "year": "2022"},
     {"name": "SUPER JUNIOR: THE LAST MAN STANDING", "year": "2023"},
+    {"name": "SURVEILLANT !", "year": "2026"},
     {"name": "SUSPECT: THE SHOOTING OF JEAN CHARLES DE MENEZES", "year": "2025"},
     {"name": "SÜPER KEDILER", "year": "2023"},
     {"name": "TAIWAN CRIME STORIES", "year": "2023"},
@@ -2847,6 +2863,9 @@
     {"name": "블러디 플라워", "year": "2026"},
     {"name": "삼식이 삼촌", "year": "2024"},
     {"name": "＜JUNG KOOK: I AM STILL＞ THE ORIGINAL", "year": "2024"}
+  ],
+  "DISNEYNOW DİZİLERİ": [
+    {"name": "WIZARDS BEYOND WAVERLY PLACE", "year": "2024"}
   ],
   "DR DİZİLERİ": [
     {"name": "1864", "year": "2014"},
@@ -3121,6 +3140,7 @@
     {"name": "APOCALYPSE: THE SECOND WORLD WAR", "year": "2009"},
     {"name": "DIX POUR CENT", "year": "2015"},
     {"name": "KABUL", "year": "2025"},
+    {"name": "MIRAGE", "year": "2020"},
     {"name": "MIRAGE", "year": "2025"},
     {"name": "THE CHALET", "year": "2018"},
     {"name": "VORTEX", "year": "2023"}
@@ -3500,6 +3520,7 @@
     {"name": "IT: WELCOME TO DERRY", "year": "2025"},
     {"name": "IT’S FLORIDA, MAN.", "year": "2024"},
     {"name": "JASMINE", "year": "2025"},
+    {"name": "JAŸ-Z IN 8", "year": "2026"},
     {"name": "JOHN ADAMS", "year": "2008"},
     {"name": "JULIA", "year": "1968"},
     {"name": "JULIA", "year": "2022"},
@@ -3809,6 +3830,7 @@
     {"name": "GET HUGE: LOOKSMAXXING TO DEATH", "year": "2026"},
     {"name": "GIRL ON THE RUN: THE HUNT FOR AMERICA'S MOST WANTED WOMAN", "year": "2026"},
     {"name": "GOOD AMERICAN FAMILY", "year": "2025"},
+    {"name": "GOOSEBUMPS: THE VANISHING", "year": "2025"},
     {"name": "GREAT EXPECTATIONS", "year": "2023"},
     {"name": "HARLOTS", "year": "2017"},
     {"name": "HELSTROM", "year": "2020"},
@@ -3879,6 +3901,7 @@
     {"name": "SPELLBOUND", "year": "2023"},
     {"name": "SQUATTERS: GET THE F*** OUT OF MY HOUSE", "year": "2026"},
     {"name": "STAR WARS: THE MANDALORIAN AND GROGU | A SPECIAL LOOK", "year": "2026"},
+    {"name": "SWIPE RIGHT ON THE DEVIL", "year": "2026"},
     {"name": "TASTE THE NATION WITH PADMA LAKSHMI", "year": "2020"},
     {"name": "TELL ME LIES", "year": "2022"},
     {"name": "THANK YOU, GOODNIGHT – THE BON JOVI STORY", "year": "2024"},
@@ -3963,6 +3986,7 @@
     {"name": "ARSENAL MILITARY ACADEMY", "year": "2019"},
     {"name": "AWAKEN", "year": "2026"},
     {"name": "BORN WITH LUCK", "year": "2026"},
+    {"name": "BUY MY BOSS", "year": "2026"},
     {"name": "CRAZY LOVE", "year": "2022"},
     {"name": "DEAREST", "year": "2021"},
     {"name": "DEAREST", "year": "2026"},
@@ -3998,6 +4022,7 @@
     {"name": "THE GIRL WHO SEES SMELLS", "year": "2015"},
     {"name": "THE HUSTLER’S GAMBIT", "year": "2026"},
     {"name": "THE KING IN LOVE", "year": "2017"},
+    {"name": "THE NET IS CLOSING", "year": "2026"},
     {"name": "WHEN I MEET THE MOON", "year": "2026"},
     {"name": "YOUR THIRD", "year": "2026"}
   ],
@@ -4438,6 +4463,7 @@
   ],
   "KANAL D DİZİLERİ": [
     {"name": "AİLE BABASI", "year": "2019"},
+    {"name": "AŞK-I MEMNU", "year": "2008"},
     {"name": "DAHA 17", "year": "2026"},
     {"name": "EŞREF RÜYA", "year": "2025"},
     {"name": "GALIP DERVIŞ", "year": "2013"},
@@ -4850,7 +4876,8 @@
   ],
   "MIGU VIDEO DİZİLERİ": [
     {"name": "BIG BROTHER IS MY GOD", "year": "2026"},
-    {"name": "KING OF COMEDY", "year": "2026"}
+    {"name": "KING OF COMEDY", "year": "2026"},
+    {"name": "TAIPING TOWN: THE JOVIAL DETECTIVE", "year": "2026"}
   ],
   "MNET DİZİLERİ": [
     {"name": "PERSEVERE, GOO HAE RA", "year": "2015"}
@@ -4895,10 +4922,12 @@
     {"name": "KONFLIKTI", "year": "2024"}
   ],
   "NATIONAL GEOGRAPHIC DİZİLERİ": [
+    {"name": "11 EYLÜL: FACIANIN TANIKLARI", "year": "2026"},
     {"name": "7 TOUGHEST DAYS", "year": "2023"},
     {"name": "9/11: REUNITED", "year": "2026"},
     {"name": "A SMALL LIGHT", "year": "2023"},
     {"name": "AFRICA EARTH'S WILD HOME", "year": "2026"},
+    {"name": "AFRIKA: VAHŞI YUVAMIZ", "year": "2026"},
     {"name": "AFRİKA: VAHŞİ YUVAMIZ", "year": "2026"},
     {"name": "ALASKA'S GRIZZLY GAUNTLET", "year": "2018"},
     {"name": "ARILARIN GIZEMLI DÜNYASI - SECRETS OF THE BEES", "year": "2026"},
@@ -4915,6 +4944,7 @@
     {"name": "GENIUS", "year": "2017"},
     {"name": "GLADIATORS: WARRIORS OF THE ANCIENT WORLD", "year": "2025"},
     {"name": "GREAT MIGRATIONS", "year": "2010"},
+    {"name": "HANNAH FRY İLE SONSUZ KEŞIF", "year": "2025"},
     {"name": "HOSTILE PLANET", "year": "2019"},
     {"name": "HOW THE TUDORS LOST THEIR HEADS", "year": "2026"},
     {"name": "HURRICANE KATRINA: RACE AGAINST TIME", "year": "2025"},
@@ -4939,14 +4969,17 @@
     {"name": "SECRETS OF THE PENGUINS", "year": "2025"},
     {"name": "SECRETS OF THE ZOO", "year": "2018"},
     {"name": "SOMETHING BIT ME!", "year": "2022"},
+    {"name": "STANFORD HAPISHANE DENEYI: GERÇEĞI AÇIĞA ÇIKARMAK", "year": "2024"},
     {"name": "SURVIVE THE TRIBE", "year": "2014"},
     {"name": "THE INCREDIBLE DR. POL", "year": "2011"},
     {"name": "THE INCREDIBLE POL FARM", "year": "2024"},
     {"name": "THE STORY OF GOD WITH MORGAN FREEMAN", "year": "2016"},
     {"name": "TOP GUNS: THE NEXT GENERATION", "year": "2025"},
+    {"name": "TOP GUNS: YENI JENERASYON", "year": "2025"},
     {"name": "TSUNAMI: KIYAMET DALGALARI", "year": "2024"},
     {"name": "TSUNAMI: RACE AGAINST TIME", "year": "2024"},
     {"name": "TSUNAMİ: KIYAMET DALGALARI", "year": "2024"},
+    {"name": "TUDORLAR: TAHT, İHANET VE İNFAZ", "year": "2026"},
     {"name": "ULTIMATE AIRPORT DUBAI", "year": "2013"},
     {"name": "UNDERDOGS", "year": "2025"},
     {"name": "UNLIKELY ANIMAL FRIENDS", "year": "2012"},
@@ -5268,6 +5301,7 @@
     {"name": "ANIMAL", "year": "2025"},
     {"name": "ANITTA: MADE IN HONÓRIO", "year": "2020"},
     {"name": "ANNE PENGUENLER", "year": "2024"},
+    {"name": "ANNELER ÇETESI", "year": "2026"},
     {"name": "ANNELER ÇETESİ", "year": "2026"},
     {"name": "ANOTHER LIFE", "year": "2019"},
     {"name": "ANOTHER SELF", "year": "2022"},
@@ -5324,6 +5358,7 @@
     {"name": "AŞIĞIM KARDEŞİM", "year": "2022"},
     {"name": "AŞK 101", "year": "2020"},
     {"name": "AŞK ALARMI", "year": "2019"},
+    {"name": "AŞK KURBANLARININ İNTIKAMI", "year": "2025"},
     {"name": "AŞK KURBANLARININ İNTİKAMI", "year": "2025"},
     {"name": "AŞK PLANI", "year": "2018"},
     {"name": "AŞKIN GERÇEK YÜZÜ", "year": "2024"},
@@ -5418,6 +5453,7 @@
     {"name": "BILLIONAIRES' BUNKER", "year": "2025"},
     {"name": "BILLIONAIRES’ BUNKER", "year": "2025"},
     {"name": "BIOHACKERS", "year": "2020"},
+    {"name": "BIR ARKADAŞ, BIR KATIL", "year": "2026"},
     {"name": "BIR ARKADAŞ, BIR KATIL - A FRIEND, A MURDERER", "year": "2026"},
     {"name": "BIR BAŞKADIR", "year": "2020"},
     {"name": "BIR DARGIN BIR BARIŞIK", "year": "2023"},
@@ -5493,6 +5529,7 @@
     {"name": "BROS", "year": "2024"},
     {"name": "BUILDING THE BAND", "year": "2025"},
     {"name": "BULLSH*T THE GAMESHOW", "year": "2022"},
+    {"name": "BURASI ACIL SERVIS", "year": "2026"},
     {"name": "BURASI ACİL SERVİS", "year": "2026"},
     {"name": "BURIED BY THE BERNARDS", "year": "2021"},
     {"name": "BURN THE HOUSE DOWN", "year": "2023"},
@@ -5566,6 +5603,7 @@
     {"name": "CENNETE HOŞ GELDINIZ", "year": "2022"},
     {"name": "CENNETE HOŞ GELDİNİZ", "year": "2022"},
     {"name": "CENNETE TAŞIN", "year": "2021"},
+    {"name": "CENNETIN DOĞUSU", "year": "2026"},
     {"name": "CENNETİN DOĞUSU", "year": "2026"},
     {"name": "CENTAURWORLD", "year": "2021"},
     {"name": "CEZA KANUNU", "year": "2023"},
@@ -5665,6 +5703,7 @@
     {"name": "CRIME SCENE: THE VANISHING AT THE CECIL HOTEL", "year": "2021"},
     {"name": "CRIME STORIES: INDIA DETECTIVES", "year": "2021"},
     {"name": "CRIMINAL CODE", "year": "2023"},
+    {"name": "CRIMINAL: BIRLEŞIK KRALLIK", "year": "2019"},
     {"name": "CRIMINAL: FRANCE", "year": "2019"},
     {"name": "CRIMINAL: GERMANY", "year": "2019"},
     {"name": "CRIMINAL: SPAIN", "year": "2019"},
@@ -5980,6 +6019,7 @@
     {"name": "GABBY’S DOLLHOUSE", "year": "2021"},
     {"name": "GALIÇYA ÇETELERI", "year": "2024"},
     {"name": "GALIÇYA ÇETELERI - GANGS OF GALICIA", "year": "2024"},
+    {"name": "GALIÇYA'DA CINAYET", "year": "2026"},
     {"name": "GALİÇYA ÇETELERİ", "year": "2024"},
     {"name": "GALİÇYA'DA CİNAYET", "year": "2026"},
     {"name": "GAMERA -REBIRTH", "year": "2023"},
@@ -6238,6 +6278,7 @@
     {"name": "IF I WERE LUISA SONZA", "year": "2023"},
     {"name": "IF I WERE LUÍSA SONZA", "year": "2023"},
     {"name": "IF WISHES COULD KILL", "year": "2026"},
+    {"name": "II. DÜNYA SAVAŞI: DÜŞMAN HATLARININ ARKASINDA", "year": "2026"},
     {"name": "II. DÜNYA SAVAŞI: ZAFERE YOLCULUK (RENKLİ)", "year": "2021"},
     {"name": "IKUSAGAMI", "year": "2025"},
     {"name": "IL GATTOPARDO", "year": "2025"},
@@ -6370,6 +6411,7 @@
     {"name": "KAYIP KIZLAR: LONG ISLAND SERI KATILI", "year": "2025"},
     {"name": "KAYIP KIZLAR: LONG ISLAND SERİ KATİLİ", "year": "2025"},
     {"name": "KAYIP KORSAN KRALLIĞI", "year": "2021"},
+    {"name": "KAYIP VAKASI: NATALEE HOLLOWAY", "year": "2026"},
     {"name": "KAÇAK VEGAN: ŞAN ŞÖHRET ŞAİBE", "year": "2022"},
     {"name": "KEEP BREATHING", "year": "2022"},
     {"name": "KEEP SWEET: PRAY AND OBEY", "year": "2022"},
@@ -6423,6 +6465,7 @@
     {"name": "KRALIÇE KLEOPATRA", "year": "2023"},
     {"name": "KRALİÇE KLEOPATRA", "year": "2023"},
     {"name": "KRISTAL GUGUK KUŞU", "year": "2025"},
+    {"name": "KRITIK SAATLER: ÖLÜMLE YAŞAM ARASINDA", "year": "2025"},
     {"name": "KRÓLOWA", "year": "2022"},
     {"name": "KRİSTAL GUGUK KUŞU", "year": "2025"},
     {"name": "KRİTİK SAATLER: ÖLÜMLE YAŞAM ARASINDA", "year": "2025"},
@@ -6512,6 +6555,7 @@
     {"name": "LLAMA LLAMA", "year": "2018"},
     {"name": "LOCKE & KEY", "year": "2020"},
     {"name": "LOCKWOOD & CO.", "year": "2023"},
+    {"name": "LONDRA'YA SALDIRI: 7 TEMMUZ BOMBACILARININ PEŞINDE", "year": "2025"},
     {"name": "LONDRA'YA SALDIRI: 7 TEMMUZ BOMBACILARININ PEŞİNDE", "year": "2025"},
     {"name": "LONDRA’YA SALDIRI: 7 TEMMUZ BOMBACILARININ PEŞINDE", "year": "2025"},
     {"name": "LONG STORY SHORT", "year": "2025"},
@@ -6650,6 +6694,7 @@
     {"name": "MH370: KAYBOLAN UÇAK", "year": "2023"},
     {"name": "MH370: THE PLANE THAT DISAPPEARED", "year": "2023"},
     {"name": "MICHAEL JACKSON: THE VERDICT", "year": "2026"},
+    {"name": "MIDASIN MÜRITLERI", "year": "2020"},
     {"name": "MIDDLEDITCH & SCHWARTZ", "year": "2020"},
     {"name": "MIDNIGHT DINER: TOKYO STORIES", "year": "2016"},
     {"name": "MIDNIGHT MASS", "year": "2021"},
@@ -6865,14 +6910,17 @@
     {"name": "PARLAK KARIYERIM", "year": "2026"},
     {"name": "PART-TIME IDOL", "year": "2017"},
     {"name": "PARTNER TRACK", "year": "2022"},
+    {"name": "PASTA MI? DEĞIL MI? CADILAR BAYRAMI", "year": "2025"},
     {"name": "PASTA MI? DEĞIL MI?: BAYRAM LEZZETLERI", "year": "2024"},
     {"name": "PASTA MI? DEĞİL Mİ?: BAYRAM LEZZETLERİ", "year": "2024"},
+    {"name": "PASTÖR'ÜN EŞININ ÖLÜMÜ", "year": "2026"},
     {"name": "PASTÖRÜN EŞININ ÖLÜMÜ", "year": "2026"},
     {"name": "PASTÖRÜN EŞİNİN ÖLÜMÜ", "year": "2026"},
     {"name": "PATRIOT ACT WITH HASAN MINHAJ", "year": "2018"},
     {"name": "PATRON BEBEK: BEŞIĞE DÖNÜŞ", "year": "2022"},
     {"name": "PATRON BEBEK: BEŞİĞE DÖNÜŞ", "year": "2022"},
     {"name": "PATRON BEBEK: YINE İŞ BAŞINDA", "year": "2018"},
+    {"name": "PATRON ÇILDIRDI", "year": "2026"},
     {"name": "PAX MASSILIA", "year": "2023"},
     {"name": "PENELOPE", "year": "2024"},
     {"name": "PENGUIN TOWN", "year": "2021"},
@@ -6889,6 +6937,7 @@
     {"name": "PET STARS", "year": "2021"},
     {"name": "PHYSICAL 100: ITALY", "year": "2026"},
     {"name": "PHYSICAL 100: MEXICO", "year": "2026"},
+    {"name": "PHYSICAL ITALIA - DA 100 A 1", "year": "2026"},
     {"name": "PHYSICAL: 100", "year": "2023"},
     {"name": "PHYSICAL: ASIA", "year": "2025"},
     {"name": "PIECES OF HER", "year": "2022"},
@@ -6926,6 +6975,7 @@
     {"name": "PULEUNGIL", "year": "2026"},
     {"name": "PULSE", "year": "2025"},
     {"name": "PÁLPITO", "year": "2022"},
+    {"name": "PØRNI", "year": "2021"},
     {"name": "Q-FORCE", "year": "2021"},
     {"name": "QUARTERBACK", "year": "2023"},
     {"name": "QUEEN CHARLOTTE: A BRIDGERTON STORY", "year": "2023"},
@@ -7026,6 +7076,7 @@
     {"name": "SALCEDO, CUERO Y BOOGALOO", "year": "2026"},
     {"name": "SALCEDO, LEATHER, AND BOOGALOO", "year": "2026"},
     {"name": "SALISH & JORDAN MATTER", "year": "2026"},
+    {"name": "SALISH'S 12 GAMES OF CHRISTMAS", "year": "2026"},
     {"name": "SALT FAT ACID HEAT", "year": "2018"},
     {"name": "SALVADOR", "year": "2026"},
     {"name": "SAMANTHA!", "year": "2018"},
@@ -7878,6 +7929,7 @@
     {"name": "ÜÇÜZLER", "year": "2023"},
     {"name": "İHANETİN BEŞ YÜZÜ", "year": "2021"},
     {"name": "İKI MEZAR", "year": "2025"},
+    {"name": "İKI ÇIFT YALAN", "year": "2026"},
     {"name": "İKİ MEZAR", "year": "2025"},
     {"name": "İKİ ÇİFT YALAN", "year": "2026"},
     {"name": "İLK AŞK, İLK FİLM", "year": "2023"},
@@ -8811,7 +8863,8 @@
   ],
   "PUHU TV DİZİLERİ": [
     {"name": "DIP", "year": "2018"},
-    {"name": "HER ŞEY MÜMKÜN", "year": "2026"}
+    {"name": "HER ŞEY MÜMKÜN", "year": "2026"},
+    {"name": "SEYYAR", "year": "2021"}
   ],
   "QUIBI DİZİLERİ": [
     {"name": "DON’T LOOK DEEPER", "year": "2020"},
@@ -9096,6 +9149,7 @@
     {"name": "MUHTEMEL AŞK", "year": "2026"},
     {"name": "SEVDAN BIR ATEŞ", "year": "2026"},
     {"name": "SEVDAN BİR ATEŞ", "year": "2026"},
+    {"name": "SUSKUNLAR", "year": "2012"},
     {"name": "TERÖR", "year": "2011"},
     {"name": "TERÖR", "year": "2018"},
     {"name": "ÇARPIŞMA", "year": "2018"}
@@ -9155,6 +9209,7 @@
     {"name": "GOMORRAH", "year": "2014"},
     {"name": "GOMORRAH: THE ORIGINS", "year": "2026"},
     {"name": "HAUSEN", "year": "2020"},
+    {"name": "HEPSI ONUN SUÇU", "year": "2025"},
     {"name": "HEPSİ ONUN SUÇU", "year": "2025"},
     {"name": "HITLER'IN ŞEYTAN ÇEMBERI", "year": "2018"},
     {"name": "HITMEN", "year": "2020"},
@@ -9628,6 +9683,7 @@
     {"name": "THE PERFECT MOTHER", "year": "2021"},
     {"name": "THE PERFECT MOTHER", "year": "2022"},
     {"name": "UNE MÈRE PARFAITE", "year": "2022"},
+    {"name": "İDEAL BIR ANNE", "year": "2021"},
     {"name": "İDEAL BİR ANNE", "year": "2021"}
   ],
   "TG4 DİZİLERİ": [
@@ -9868,7 +9924,8 @@
     {"name": "URBAN LEGEND", "year": "2022"}
   ],
   "TRT 1 DİZİLERİ": [
-    {"name": "FILINTA : BIR OSMANLI POLISIYESI", "year": "2014"}
+    {"name": "FILINTA : BIR OSMANLI POLISIYESI", "year": "2014"},
+    {"name": "RAMAZAN GÜZELDIR", "year": "2009"}
   ],
   "TRT DİZİLERİ": [
     {"name": "ADALETT", "year": "2023"},
@@ -9878,6 +9935,7 @@
     {"name": "AYŞE", "year": "2026"},
     {"name": "BARBAROSLAR AKDENIZ'IN KILICI", "year": "2021"},
     {"name": "BÜYÜMEK!", "year": "2022"},
+    {"name": "EVLILIK GÜZELDIR", "year": "2026"},
     {"name": "EVLİLİK GÜZELDİR", "year": "2026"},
     {"name": "EYVAH! RAMAZAN BEY", "year": "2023"},
     {"name": "GASSAL", "year": "2024"},
@@ -10388,6 +10446,7 @@
     {"name": "TREADSTONE", "year": "2019"},
     {"name": "UNSOLVED: THE MURDERS OF TUPAC AND THE NOTORIOUS B.I.G.", "year": "2018"},
     {"name": "WHITE COLLAR", "year": "2009"},
+    {"name": "İSTILA", "year": "2021"},
     {"name": "İSTİLA", "year": "2021"}
   ],
   "V LIVE DİZİLERİ": [
