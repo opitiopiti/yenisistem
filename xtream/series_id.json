@@ -25634,8 +25634,8 @@
   "5303": {
     "name": "Scrubs (2026) (2026)",
     "last_season": 2,
-    "last_episode": 8,
-    "last_modified": 1795688972
+    "last_episode": 9,
+    "last_modified": 1796333003
   },
   "5304": {
     "name": "Scrubs (2001)",
@@ -34742,8 +34742,8 @@
   "6827": {
     "name": "The Iceblade Sorcerer Shall Rule the World II (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 8,
-    "last_modified": 1795728184
+    "last_episode": 9,
+    "last_modified": 1796333003
   },
   "6828": {
     "name": "The Laid-Off Cheat-Granting Mage Enjoys A Second Lease on Life (2026) İNGİLİZCE",
@@ -34760,8 +34760,8 @@
   "6830": {
     "name": "The Ramparts of Ice Season 2 (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1795713848
+    "last_episode": 10,
+    "last_modified": 1796333003
   },
   "6831": {
     "name": "The Seven Knights of the Marronnier Kingdom (2026) İNGİLİZCE",
@@ -49928,8 +49928,8 @@
   "9392": {
     "name": "What A Boss Wants (2026)",
     "last_season": 1,
-    "last_episode": 7,
-    "last_modified": 1796246683
+    "last_episode": 8,
+    "last_modified": 1796333003
   },
   "9393": {
     "name": "My Secret Boyfriends (2026)",
@@ -50516,8 +50516,8 @@
   "9491": {
     "name": "Nine to Six (2026)",
     "last_season": 1,
-    "last_episode": 3,
-    "last_modified": 1796246683
+    "last_episode": 4,
+    "last_modified": 1796333003
   },
   "9492": {
     "name": "Shinji: Double Shuffle (2026)",
@@ -58312,5 +58312,11 @@
     "last_season": 1,
     "last_episode": 8,
     "last_modified": 1796318743
+  },
+  "12932": {
+    "name": "Empress of Flames (2026)",
+    "last_season": 1,
+    "last_episode": 6,
+    "last_modified": 1796333003
   }
 }
