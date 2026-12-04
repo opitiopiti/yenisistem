@@ -1964,8 +1964,8 @@
   "1329": {
     "name": "Dexter: Resurrection (2025)",
     "last_season": 2,
-    "last_episode": 5,
-    "last_modified": 1795800203
+    "last_episode": 6,
+    "last_modified": 1796390637
   },
   "1330": {
     "name": "Dexter (2006)",
@@ -7670,8 +7670,8 @@
   "2283": {
     "name": "Tulsa King (2022)",
     "last_season": 4,
-    "last_episode": 7,
-    "last_modified": 1795829008
+    "last_episode": 8,
+    "last_modified": 1796390637
   },
   "2284": {
     "name": "Tupelo Kralları: Gerçek Bir Suç Öyküsü (2024)",
@@ -28615,9 +28615,9 @@
   },
   "5803": {
     "name": "The Devil'S Hour (2022)",
-    "last_season": 2,
+    "last_season": 3,
     "last_episode": 5,
-    "last_modified": 1795688972
+    "last_modified": 1796390637
   },
   "5804": {
     "name": "The Devil'S Plan (2023)",
@@ -34574,8 +34574,8 @@
   "6799": {
     "name": "Jojo'S Bizarre Adventure: Steel Ball Run (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 11,
-    "last_modified": 1795771621
+    "last_episode": 12,
+    "last_modified": 1796390637
   },
   "6800": {
     "name": "Magical Explorer (2026) İNGİLİZCE",
@@ -34916,8 +34916,8 @@
   "6856": {
     "name": "Nocturne (2026)",
     "last_season": 1,
-    "last_episode": 6,
-    "last_modified": 1795688972
+    "last_episode": 7,
+    "last_modified": 1796390637
   },
   "6857": {
     "name": "Obsess (2026)",
@@ -42182,8 +42182,8 @@
   "8094": {
     "name": "Mistletoe Murders (2024)",
     "last_season": 3,
-    "last_episode": 4,
-    "last_modified": 1795829008
+    "last_episode": 5,
+    "last_modified": 1796390637
   },
   "8095": {
     "name": "Poppa'S House (2024)",
@@ -46562,8 +46562,8 @@
   "8824": {
     "name": "Awkwafina: the Unlikely Cook (2026)",
     "last_season": 1,
-    "last_episode": 5,
-    "last_modified": 1795688972
+    "last_episode": 6,
+    "last_modified": 1796390637
   },
   "8825": {
     "name": "Melania Rea (2026)",
@@ -46592,8 +46592,8 @@
   "8829": {
     "name": "Cupertino (2026)",
     "last_season": 1,
-    "last_episode": 8,
-    "last_modified": 1795688972
+    "last_episode": 9,
+    "last_modified": 1796390637
   },
   "8830": {
     "name": "The Black Dagger Brotherhood (2025)",
@@ -46604,8 +46604,8 @@
   "8831": {
     "name": "Eternally Yours (2026)",
     "last_season": 1,
-    "last_episode": 7,
-    "last_modified": 1795688972
+    "last_episode": 8,
+    "last_modified": 1796390637
   },
   "8832": {
     "name": "The Producer (2026)",
@@ -50042,8 +50042,8 @@
   "9411": {
     "name": "Silent Night (2026)",
     "last_season": 1,
-    "last_episode": 3,
-    "last_modified": 1795800203
+    "last_episode": 4,
+    "last_modified": 1796390637
   },
   "9412": {
     "name": "Clangold (2026)",
@@ -50060,8 +50060,8 @@
   "9414": {
     "name": "12 12 12 (2026)",
     "last_season": 1,
-    "last_episode": 4,
-    "last_modified": 1795688972
+    "last_episode": 5,
+    "last_modified": 1796390637
   },
   "9415": {
     "name": "Lost10 (2026)",
@@ -50300,8 +50300,8 @@
   "9455": {
     "name": "Percy Jackson ve Olimposlular (2023)",
     "last_season": 3,
-    "last_episode": 4,
-    "last_modified": 1795829008
+    "last_episode": 6,
+    "last_modified": 1796390637
   },
   "9456": {
     "name": "Bill’S Included (2026)",
@@ -50372,8 +50372,8 @@
   "9467": {
     "name": "Fight for My Way (2026)",
     "last_season": 1,
-    "last_episode": 1,
-    "last_modified": 1795688972
+    "last_episode": 3,
+    "last_modified": 1796390637
   },
   "9468": {
     "name": "Memoriæ (2026)",
@@ -58360,5 +58360,23 @@
     "last_season": 1,
     "last_episode": 16,
     "last_modified": 1796376432
+  },
+  "13244": {
+    "name": "Ghosts 2021 (2021)",
+    "last_season": 5,
+    "last_episode": 15,
+    "last_modified": 1796390637
+  },
+  "13248": {
+    "name": "Anti-Fraud Showdown (2026)",
+    "last_season": 1,
+    "last_episode": 6,
+    "last_modified": 1796390637
+  },
+  "13249": {
+    "name": "Live in This Moment (2026)",
+    "last_season": 1,
+    "last_episode": 3,
+    "last_modified": 1796390637
   }
 }
