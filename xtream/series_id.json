@@ -242,8 +242,8 @@
   "1041": {
     "name": "Abbott Elementary (2021)",
     "last_season": 6,
-    "last_episode": 6,
-    "last_modified": 1795688972
+    "last_episode": 7,
+    "last_modified": 1796361845
   },
   "1042": {
     "name": "Absolute Value of Romance (2026)",
@@ -6950,8 +6950,8 @@
   "2163": {
     "name": "The Kardashians (2022)",
     "last_season": 8,
-    "last_episode": 8,
-    "last_modified": 1795728184
+    "last_episode": 9,
+    "last_modified": 1796361845
   },
   "2164": {
     "name": "The King of Queens (1998)",
@@ -50252,8 +50252,8 @@
   "9447": {
     "name": "Çiçekçi Kiz (2026) TR",
     "last_season": 1,
-    "last_episode": 5,
-    "last_modified": 1795728184
+    "last_episode": 7,
+    "last_modified": 1796361845
   },
   "9448": {
     "name": "Canavar Yasasi (2026)",
@@ -58324,5 +58324,11 @@
     "last_season": 1,
     "last_episode": 6,
     "last_modified": 1796347961
+  },
+  "13086": {
+    "name": "Güller ve Günahlar (2025) TR",
+    "last_season": 2,
+    "last_episode": 11,
+    "last_modified": 1796361845
   }
 }
