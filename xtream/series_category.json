@@ -613,6 +613,7 @@
     {"name": "PRIME DAY SHOW", "year": "2021"},
     {"name": "PRIMO", "year": "2023"},
     {"name": "PRISMA", "year": "2022"},
+    {"name": "QUIZ FROM GOD", "year": "2026"},
     {"name": "RAAKH", "year": "2026"},
     {"name": "RAFAEL NADAL", "year": "2026"},
     {"name": "RANGEEN", "year": "2025"},
@@ -3004,6 +3005,9 @@
     {"name": "I WOKE UP A VAMPIRE", "year": "2023"},
     {"name": "LOST & FOUND MUSIC STUDIOS", "year": "2015"}
   ],
+  "FLOOXER DİZİLERİ": [
+    {"name": "PAQUITA SALAS", "year": "2016"}
+  ],
   "FOD DİZİLERİ": [
     {"name": "DUTY FIRST, KISS LATER", "year": "2026"},
     {"name": "GOOD MORNING CALL", "year": "2016"}
@@ -3988,6 +3992,7 @@
     {"name": "BORN WITH LUCK", "year": "2026"},
     {"name": "BUY MY BOSS", "year": "2026"},
     {"name": "CRAZY LOVE", "year": "2022"},
+    {"name": "CRIMSON CURRENTS BEFORE DAWN", "year": "2026"},
     {"name": "DEAREST", "year": "2021"},
     {"name": "DEAREST", "year": "2026"},
     {"name": "DON’T BE TOO EMOTIONAL", "year": "2026"},
@@ -6880,6 +6885,7 @@
     {"name": "ORGANİZE İŞLER: KARUN HAZİNESİ", "year": "2026"},
     {"name": "OSMOSIS", "year": "2019"},
     {"name": "OTUR, SIFIR!", "year": "2026"},
+    {"name": "OUR BLUES", "year": "2026"},
     {"name": "OUR GREAT NATIONAL PARKS", "year": "2022"},
     {"name": "OUR LIVING WORLD", "year": "2024"},
     {"name": "OUR OCEANS", "year": "2024"},
@@ -9696,6 +9702,9 @@
   ],
   "TG4 PLAYER DİZİLERİ": [
     {"name": "BOGLANDS", "year": "2024"}
+  ],
+  "THAI PBS DİZİLERİ": [
+    {"name": "THE SUMMER WE MET", "year": "2025"}
   ],
   "THE CW DİZİLERİ": [
     {"name": "4400", "year": "2021"},
