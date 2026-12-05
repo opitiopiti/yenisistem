@@ -3740,8 +3740,8 @@
   "1626": {
     "name": "Konuşanlar (2020) TR",
     "last_season": 7,
-    "last_episode": 9,
-    "last_modified": 1795814637
+    "last_episode": 10,
+    "last_modified": 1796433776
   },
   "1627": {
     "name": "Kopyacı Katil (2023)",
@@ -8246,8 +8246,8 @@
   "2379": {
     "name": "Yellowjackets (2021)",
     "last_season": 4,
-    "last_episode": 2,
-    "last_modified": 1795814637
+    "last_episode": 3,
+    "last_modified": 1796433776
   },
   "2380": {
     "name": "Yellowstone (2018)",
@@ -57950,8 +57950,8 @@
   "11756": {
     "name": "The Melody of Love (2026)",
     "last_season": 1,
-    "last_episode": 12,
-    "last_modified": 1796318743
+    "last_episode": 13,
+    "last_modified": 1796433776
   },
   "11837": {
     "name": "The Boy Who Stole Billions (2026)",
@@ -58402,5 +58402,35 @@
     "last_season": 1,
     "last_episode": 3,
     "last_modified": 1796419459
+  },
+  "13485": {
+    "name": "The Flower Girl (2026) TR",
+    "last_season": 1,
+    "last_episode": 7,
+    "last_modified": 1796433776
+  },
+  "13486": {
+    "name": "All the Love Our Hearts Carry (2026)",
+    "last_season": 1,
+    "last_episode": 7,
+    "last_modified": 1796433776
+  },
+  "13487": {
+    "name": "O Saathi Re (2026)",
+    "last_season": 1,
+    "last_episode": 6,
+    "last_modified": 1796433776
+  },
+  "13488": {
+    "name": "Yabik: Az Demli Ekip (2026)",
+    "last_season": 1,
+    "last_episode": 1,
+    "last_modified": 1796433776
+  },
+  "13489": {
+    "name": "Savaşan Dünya - the World At War (1973)",
+    "last_season": 1,
+    "last_episode": 26,
+    "last_modified": 1796433776
   }
 }
