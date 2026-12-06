@@ -57,7 +57,7 @@
   
   "videoplays": { 
     "priority": 15, 
-    "enabled": true },
+    "enabled": false },
   
   "imagestoo": { 
     "priority": 16, 
