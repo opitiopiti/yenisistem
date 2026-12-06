@@ -35197,9 +35197,9 @@
   },
   "6905": {
     "name": "Çirkin (2026) TR",
-    "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1795688972
+    "last_season": 2,
+    "last_episode": 3,
+    "last_modified": 1796534600
   },
   "6906": {
     "name": "The Ghost In the Shell - Bölüm 01: Giriş + Süper Spartalı İ (2026)",
@@ -35942,8 +35942,8 @@
   "7029": {
     "name": "Muhtemel Aşk (2026) TR",
     "last_season": 1,
-    "last_episode": 18,
-    "last_modified": 1795688972
+    "last_episode": 24,
+    "last_modified": 1796534600
   },
   "7030": {
     "name": "Nippon Sangoku (2026)",
@@ -58468,5 +58468,17 @@
     "last_season": 1,
     "last_episode": 8,
     "last_modified": 1796520185
+  },
+  "13960": {
+    "name": "Aşk ve Gurur (2026)",
+    "last_season": 1,
+    "last_episode": 6,
+    "last_modified": 1796534600
+  },
+  "13961": {
+    "name": "Define Adasi (2026)",
+    "last_season": 1,
+    "last_episode": 6,
+    "last_modified": 1796534600
   }
 }
