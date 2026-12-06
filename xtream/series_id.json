@@ -34496,8 +34496,8 @@
   "6786": {
     "name": "Dreamland (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 7,
-    "last_modified": 1795901046
+    "last_episode": 8,
+    "last_modified": 1796520185
   },
   "6787": {
     "name": "Even the Student Council Has Its Holes! (2026) İNGİLİZCE",
@@ -41522,8 +41522,8 @@
   "7984": {
     "name": "Dexter Dırılış (2025)",
     "last_season": 2,
-    "last_episode": 5,
-    "last_modified": 1795915354
+    "last_episode": 6,
+    "last_modified": 1796520185
   },
   "7985": {
     "name": "Kalamar Oyunu (2021)",
@@ -58363,9 +58363,9 @@
   },
   "13244": {
     "name": "Ghosts 2021 (2021)",
-    "last_season": 5,
-    "last_episode": 15,
-    "last_modified": 1796390637
+    "last_season": 6,
+    "last_episode": 3,
+    "last_modified": 1796520185
   },
   "13248": {
     "name": "Anti-Fraud Showdown (2026)",
@@ -58462,5 +58462,11 @@
     "last_season": 1,
     "last_episode": 1,
     "last_modified": 1796491413
+  },
+  "13881": {
+    "name": "En Diciembre Llegaban Las Brisas (2026)",
+    "last_season": 1,
+    "last_episode": 8,
+    "last_modified": 1796520185
   }
 }
