@@ -42800,8 +42800,8 @@
   "8197": {
     "name": "Grimsburg (2024)",
     "last_season": 3,
-    "last_episode": 9,
-    "last_modified": 1796088193
+    "last_episode": 10,
+    "last_modified": 1796692976
   },
   "8198": {
     "name": "Truelove (2024)",
@@ -58558,5 +58558,11 @@
     "last_season": 1,
     "last_episode": 1,
     "last_modified": 1796678655
+  },
+  "14357": {
+    "name": "Menekşe (2026) TR",
+    "last_season": 1,
+    "last_episode": 1,
+    "last_modified": 1796692976
   }
 }
