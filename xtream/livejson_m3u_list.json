@@ -4,6 +4,10 @@
     "enabled": true
   },
   {
+    "url": "https://raw.githubusercontent.com/opitiopiti/m3ufile/main/sabitm3u/dengetv.m3u",
+    "enabled": true
+  },
+  {
     "url": "https://raw.githubusercontent.com/opitiopiti/m3ufile/main/sabitm3u/rectvbein.m3u",
     "enabled": false
   },
