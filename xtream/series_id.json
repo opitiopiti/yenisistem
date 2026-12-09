@@ -32545,9 +32545,9 @@
   },
   "6459": {
     "name": "Tuiskoms (2025)",
-    "last_season": 1,
-    "last_episode": 7,
-    "last_modified": 1795688972
+    "last_season": 2,
+    "last_episode": 6,
+    "last_modified": 1796822704
   },
   "6460": {
     "name": "Tumble Leaf (2013)",
@@ -35066,8 +35066,8 @@
   "6883": {
     "name": "NCIS: New York (2026)",
     "last_season": 1,
-    "last_episode": 7,
-    "last_modified": 1796275400
+    "last_episode": 8,
+    "last_modified": 1796822704
   },
   "6884": {
     "name": "Son Masa (2026)",
@@ -38960,14 +38960,14 @@
   "7556": {
     "name": "Anne Yarisi (2026)",
     "last_season": 1,
-    "last_episode": 10,
-    "last_modified": 1796174602
+    "last_episode": 11,
+    "last_modified": 1796822704
   },
   "7557": {
     "name": "Tuzlu Kahve (2026) TR",
     "last_season": 1,
-    "last_episode": 13,
-    "last_modified": 1796189319
+    "last_episode": 14,
+    "last_modified": 1796822704
   },
   "7558": {
     "name": "Başkalarının Hayatı (2026) TR",
@@ -48554,8 +48554,8 @@
   "9161": {
     "name": "Mehmed: Fetihler Sultani (2024)",
     "last_season": 4,
-    "last_episode": 10,
-    "last_modified": 1796260995
+    "last_episode": 11,
+    "last_modified": 1796822704
   },
   "9162": {
     "name": "Such Brave Girls (2023)",
@@ -49958,8 +49958,8 @@
   "9397": {
     "name": "Salty Coffee (2026) TR",
     "last_season": 1,
-    "last_episode": 13,
-    "last_modified": 1796246683
+    "last_episode": 14,
+    "last_modified": 1796822704
   },
   "9398": {
     "name": "Alicias Law (2026)",
@@ -58010,8 +58010,8 @@
   "12326": {
     "name": "Susuz Yaz (2026) TR",
     "last_season": 1,
-    "last_episode": 1,
-    "last_modified": 1796189319
+    "last_episode": 2,
+    "last_modified": 1796822704
   },
   "12327": {
     "name": "Collect & Praise (2026)",
@@ -58562,7 +58562,13 @@
   "14357": {
     "name": "Menekşe (2026) TR",
     "last_season": 1,
-    "last_episode": 1,
-    "last_modified": 1796692976
+    "last_episode": 2,
+    "last_modified": 1796822704
+  },
+  "14434": {
+    "name": "Grifters (2026)",
+    "last_season": 1,
+    "last_episode": 8,
+    "last_modified": 1796822704
   }
 }
