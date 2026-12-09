@@ -107,6 +107,10 @@
     "priority": 27, 
     "enabled": true },
   
+  "denge": { 
+    "priority": 28, 
+    "enabled": true },
+  
 
   "hdplayersystem": { 
     "priority": 99, 
