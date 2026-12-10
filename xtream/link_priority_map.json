@@ -110,7 +110,10 @@
   "denge": { 
     "priority": 28, 
     "enabled": true },
-  
+
+  "vixolity": { 
+    "priority": 29, 
+    "enabled": true },
 
   "hdplayersystem": { 
     "priority": 99, 
