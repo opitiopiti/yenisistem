@@ -4369,9 +4369,9 @@
   },
   "1732": {
     "name": "Maxton Hall - Aramızdaki Dünya (2024)",
-    "last_season": 2,
-    "last_episode": 6,
-    "last_modified": 1795688972
+    "last_season": 3,
+    "last_episode": 2,
+    "last_modified": 1796880460
   },
   "1733": {
     "name": "Mayans M.c. (2018)",
@@ -15620,8 +15620,8 @@
   "3615": {
     "name": "Fire Country (2022)",
     "last_season": 5,
-    "last_episode": 4,
-    "last_modified": 1795829008
+    "last_episode": 5,
+    "last_modified": 1796880460
   },
   "3616": {
     "name": "Firefly Lane (2021)",
@@ -36098,8 +36098,8 @@
   "7055": {
     "name": "Oyuna Devam (2025)",
     "last_season": 2,
-    "last_episode": 6,
-    "last_modified": 1796275400
+    "last_episode": 7,
+    "last_modified": 1796880460
   },
   "7056": {
     "name": "Aşk Kurbanlarının İntikamı (2025)",
@@ -36392,8 +36392,8 @@
   "7105": {
     "name": "Pis Maymun (2024)",
     "last_season": 2,
-    "last_episode": 1,
-    "last_modified": 1796275400
+    "last_episode": 2,
+    "last_modified": 1796880460
   },
   "7106": {
     "name": "The Franchise (2024)",
@@ -58582,5 +58582,11 @@
     "last_season": 1,
     "last_episode": 3,
     "last_modified": 1796865906
+  },
+  "14665": {
+    "name": "Rauls (2026)",
+    "last_season": 1,
+    "last_episode": 8,
+    "last_modified": 1796880460
   }
 }
