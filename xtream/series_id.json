@@ -30710,8 +30710,8 @@
   "6152": {
     "name": "The Ramparts of Ice (2026)",
     "last_season": 2,
-    "last_episode": 9,
-    "last_modified": 1795728184
+    "last_episode": 10,
+    "last_modified": 1796865906
   },
   "6153": {
     "name": "The Rational Life (2021)",
@@ -41311,9 +41311,9 @@
   },
   "7949": {
     "name": "Watch Maxton Hall - the World Between Us (2024)",
-    "last_season": 2,
-    "last_episode": 6,
-    "last_modified": 1795688972
+    "last_season": 3,
+    "last_episode": 2,
+    "last_modified": 1796865906
   },
   "7950": {
     "name": "The Artist (2025)",
@@ -58576,5 +58576,11 @@
     "last_season": 1,
     "last_episode": 6,
     "last_modified": 1796837200
+  },
+  "14588": {
+    "name": "Galıçya'da Cınayet - Murder In Galıcıa (2026)",
+    "last_season": 1,
+    "last_episode": 3,
+    "last_modified": 1796865906
   }
 }
