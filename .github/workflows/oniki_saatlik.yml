@@ -1,4 +1,4 @@
-name: 12 Saatlik M3U Sistemi
+name: 11 Saatlik M3U Sistemi
 
 on:
   workflow_dispatch:
@@ -14,10 +14,10 @@ jobs:
       - name: VPS M3U GET İstekleri Gönder
         shell: bash
         env:
-          ONIKI_SAATLIK_M3U_LINK_DIZI_1: ${{ secrets.ONIKI_SAATLIK_M3U_LINK_DIZI_1 }}
-          ONIKI_SAATLIK_M3U_LINK_DIZI_2: ${{ secrets.ONIKI_SAATLIK_M3U_LINK_DIZI_2 }}
-          ONIKI_SAATLIK_M3U_LINK_DIZI_3: ${{ secrets.ONIKI_SAATLIK_M3U_LINK_DIZI_3 }}
-          ONIKI_SAATLIK_M3U_LINK_FILM_1: ${{ secrets.ONIKI_SAATLIK_M3U_LINK_FILM_1 }}
+          ONBIR_SAATLIK_M3U_LINK_DIZI_1: ${{ secrets.ONBIR_SAATLIK_M3U_LINK_DIZI_1 }}
+          ONBIR_SAATLIK_M3U_LINK_DIZI_2: ${{ secrets.ONBIR_SAATLIK_M3U_LINK_DIZI_2 }}
+          ONBIR_SAATLIK_M3U_LINK_DIZI_3: ${{ secrets.ONBIR_SAATLIK_M3U_LINK_DIZI_3 }}
+          ONBIR_SAATLIK_M3U_LINK_FILM_1: ${{ secrets.ONBIR_SAATLIK_M3U_LINK_FILM_1 }}
         run: |
           python3 - <<'PY'
           import os
@@ -26,10 +26,10 @@ jobs:
           import urllib.error
 
           links = {
-              "Dizi": os.environ.get("ONIKI_SAATLIK_M3U_LINK_DIZI_1", "").strip(),
-              "Dizi1": os.environ.get("ONIKI_SAATLIK_M3U_LINK_DIZI_2", "").strip(),
-              "Dizi2": os.environ.get("ONIKI_SAATLIK_M3U_LINK_DIZI_3", "").strip(),
-              "Film": os.environ.get("ONIKI_SAATLIK_M3U_LINK_FILM_1", "").strip()
+              "Dizi": os.environ.get("ONBIR_SAATLIK_M3U_LINK_DIZI_1", "").strip(),
+              "Dizi1": os.environ.get("ONBIR_SAATLIK_M3U_LINK_DIZI_2", "").strip(),
+              "Dizi2": os.environ.get("ONBIR_SAATLIK_M3U_LINK_DIZI_3", "").strip(),
+              "Film": os.environ.get("ONBIR_SAATLIK_M3U_LINK_FILM_1", "").strip()
           }
 
           errors = []
