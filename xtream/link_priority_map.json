@@ -117,7 +117,7 @@
   
   "canlidizi": { 
     "priority": 98, 
-    "enabled": true },
+    "enabled": false },
 
   "mediafire": { 
     "priority": 10101, 
