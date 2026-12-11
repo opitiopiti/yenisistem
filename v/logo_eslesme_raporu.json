@@ -1,15 +1,11 @@
 {
   "mod": "INDIRME",
   "istatistik": {
-    "indirildi:iptv_exact_name_country": 1,
-    "indirildi:vavoo": 1,
     "indirilemedi:missing": 3948,
-    "kayitli:v_klasoru": 3213
+    "kayitli:v_klasoru": 3215
   },
   "eslesme_istatistigi": {
-    "iptv_exact_name_country": 1,
-    "iptv_tvg_id": 4,
-    "vavoo_katalog_logo_adresi_var": 1
+    "iptv_tvg_id": 4
   },
   "kayitsiz_kanallar": [
     {
@@ -69277,8 +69273,8 @@
       "ulke": "Arabia",
       "tvg": "RotanaCinema.sa",
       "dosya": "sa/rotanacinema.png",
-      "durum": "indirildi",
-      "kaynak": "vavoo",
+      "durum": "kayitli",
+      "kaynak": "v_klasoru",
       "iptv_eslesme": null
     },
     {
@@ -113255,9 +113251,9 @@
       "ulke": "Spain",
       "tvg": "A3Series.es",
       "dosya": "es/a3serieshd.png",
-      "durum": "indirildi",
-      "kaynak": "iptv_exact_name_country",
-      "iptv_eslesme": "iptv_exact_name_country"
+      "durum": "kayitli",
+      "kaynak": "v_klasoru",
+      "iptv_eslesme": null
     },
     {
       "kanal": "ACTIVA TV",
