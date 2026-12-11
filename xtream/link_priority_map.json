@@ -65,7 +65,7 @@
 
   "diziroom": { 
     "priority": 17, 
-    "enabled": false },
+    "enabled": true },
 
   "vidmixi": { 
     "priority": 18, 
