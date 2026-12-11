@@ -34514,8 +34514,8 @@
   "6789": {
     "name": "Firefly Wedding (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1796405058
+    "last_episode": 10,
+    "last_modified": 1797014629
   },
   "6790": {
     "name": "From Far Away (2026) İNGİLİZCE",
@@ -34688,8 +34688,8 @@
   "6818": {
     "name": "Sorry About My Little Brothers (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 22,
-    "last_modified": 1796405058
+    "last_episode": 23,
+    "last_modified": 1797014629
   },
   "6819": {
     "name": "So What'S Wrong With Getting Reborn As A Goblin? (2026) İNGİLİZCE",
@@ -34718,8 +34718,8 @@
   "6823": {
     "name": "The Apothecary Diaries 3Rd Season (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 10,
-    "last_modified": 1796405058
+    "last_episode": 11,
+    "last_modified": 1797014629
   },
   "6824": {
     "name": "The Cold Sato-San Is Only Sweet to Me (2026) İNGİLİZCE",
@@ -34784,14 +34784,14 @@
   "6834": {
     "name": "Tokyo Revengers: Battle of Three Deities (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 10,
-    "last_modified": 1796419459
+    "last_episode": 11,
+    "last_modified": 1797014629
   },
   "6835": {
     "name": "Tougen Anki: Nikko Kegon Falls Arc (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 10,
-    "last_modified": 1796405058
+    "last_episode": 11,
+    "last_modified": 1797014629
   },
   "6836": {
     "name": "Umayuru: Full Gate! (2026) İNGİLİZCE",
@@ -50252,8 +50252,8 @@
   "9447": {
     "name": "Çiçekçi Kiz (2026) TR",
     "last_season": 1,
-    "last_episode": 7,
-    "last_modified": 1796361845
+    "last_episode": 9,
+    "last_modified": 1797014629
   },
   "9448": {
     "name": "Canavar Yasasi (2026)",
@@ -57950,8 +57950,8 @@
   "11756": {
     "name": "The Melody of Love (2026)",
     "last_season": 1,
-    "last_episode": 22,
-    "last_modified": 1796937906
+    "last_episode": 23,
+    "last_modified": 1797014629
   },
   "11837": {
     "name": "The Boy Who Stole Billions (2026)",
@@ -58400,8 +58400,8 @@
   "13407": {
     "name": "The Flower Girl (2026)",
     "last_season": 1,
-    "last_episode": 3,
-    "last_modified": 1796419459
+    "last_episode": 7,
+    "last_modified": 1797014629
   },
   "13485": {
     "name": "The Flower Girl (2026) TR",
@@ -58648,5 +58648,17 @@
     "last_season": 1,
     "last_episode": 8,
     "last_modified": 1797000330
+  },
+  "15050": {
+    "name": "Love in the Ashes (2026)",
+    "last_season": 1,
+    "last_episode": 13,
+    "last_modified": 1797014629
+  },
+  "15054": {
+    "name": "Salty Coffee (2026)",
+    "last_season": 1,
+    "last_episode": 14,
+    "last_modified": 1797014629
   }
 }
