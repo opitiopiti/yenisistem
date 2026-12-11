@@ -1,4 +1,4 @@
-name: 23 Saatlik M3U Sistemi
+name: 22 Saatlik M3U Sistemi
 
 on:
   workflow_dispatch:
@@ -14,8 +14,8 @@ jobs:
       - name: VPS M3U GET İstekleri Gönder
         shell: bash
         env:
-          YIRMIUCSAAT_M3U_LINK_DIZI_1: ${{ secrets.YIRMIUCSAAT_M3U_LINK_DIZI_1 }}
-          YIRMIUCSAAT_M3U_LINK_DIZI_2: ${{ secrets.YIRMIUCSAAT_M3U_LINK_DIZI_2 }}
+          YIRMIIKISAAT_M3U_LINK_DIZI_1: ${{ secrets.YIRMIIKISAAT_M3U_LINK_DIZI_1 }}
+          YIRMIIKISAAT_M3U_LINK_DIZI_2: ${{ secrets.YIRMIIKISAAT_M3U_LINK_DIZI_2 }}
         run: |
           python3 - <<'PY'
           import os
@@ -24,8 +24,8 @@ jobs:
           import urllib.error
 
           links = {
-              "Dizi": os.environ.get("YIRMIUCSAAT_M3U_LINK_DIZI_1", "").strip(),
-              "Dizi1": os.environ.get("YIRMIUCSAAT_M3U_LINK_DIZI_2", "").strip(),
+              "Dizi": os.environ.get("YIRMIIKISAAT_M3U_LINK_DIZI_1", "").strip(),
+              "Dizi1": os.environ.get("YIRMIIKISAAT_M3U_LINK_DIZI_2", "").strip(),
           }
 
           errors = []
