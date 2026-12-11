@@ -16,7 +16,6 @@ jobs:
         env:
           ON_SAATLIK_M3U_LINK_DIZI_1: ${{ secrets.ONBIR_SAATLIK_M3U_LINK_DIZI_1 }}
           ON_SAATLIK_M3U_LINK_DIZI_2: ${{ secrets.ONBIR_SAATLIK_M3U_LINK_DIZI_2 }}
-          ON_SAATLIK_M3U_LINK_DIZI_3: ${{ secrets.ONBIR_SAATLIK_M3U_LINK_DIZI_3 }}
           ON_SAATLIK_M3U_LINK_FILM_1: ${{ secrets.ONBIR_SAATLIK_M3U_LINK_FILM_1 }}
         run: |
           python3 - <<'PY'
@@ -28,7 +27,6 @@ jobs:
           links = {
               "Dizi": os.environ.get("ONBIR_SAATLIK_M3U_LINK_DIZI_1", "").strip(),
               "Dizi1": os.environ.get("ONBIR_SAATLIK_M3U_LINK_DIZI_2", "").strip(),
-              "Dizi2": os.environ.get("ONBIR_SAATLIK_M3U_LINK_DIZI_3", "").strip(),
               "Film": os.environ.get("ONBIR_SAATLIK_M3U_LINK_FILM_1", "").strip()
           }
 
