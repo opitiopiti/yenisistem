@@ -75,44 +75,40 @@
     "priority": 19, 
     "enabled": true },
 
-  "videoplays": { 
+  "okru": { 
     "priority": 20, 
     "enabled": true },
 
-  "okru": { 
+  "diziyou": { 
     "priority": 21, 
     "enabled": true },
 
-  "diziyou": { 
+  "videopark": { 
     "priority": 22, 
     "enabled": true },
 
-  "videopark": { 
+  "setfilmizle": { 
     "priority": 23, 
     "enabled": true },
 
-  "setfilmizle": { 
+  "dizilab2": { 
     "priority": 24, 
     "enabled": true },
 
-  "dizilab2": { 
+  "dizibal": { 
     "priority": 25, 
     "enabled": true },
 
-  "dizibal": { 
-    "priority": 26, 
-    "enabled": true },
-
   "dosyaload": { 
-    "priority": 27, 
+    "priority": 26, 
     "enabled": true },
   
   "denge": { 
-    "priority": 28, 
+    "priority": 27, 
     "enabled": true },
 
   "vixolity": { 
-    "priority": 29, 
+    "priority": 28, 
     "enabled": true },
 
   "hdplayersystem": { 
