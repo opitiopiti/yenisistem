@@ -61,7 +61,7 @@
   
   "imagestoo": { 
     "priority": 16, 
-    "enabled": false },
+    "enabled": true },
 
   "diziroom": { 
     "priority": 17, 
