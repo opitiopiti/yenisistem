@@ -9,7 +9,7 @@
 
   "freeshot": { 
     "priority": 3, 
-    "enabled": true },
+    "enabled": false },
 
   "tabiyayinlari": {
     "priority": 4, 
