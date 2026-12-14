@@ -50126,8 +50126,8 @@
   "9426": {
     "name": "Sword & Silence (2026)",
     "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1797180330
+    "last_episode": 10,
+    "last_modified": 1797208978
   },
   "9427": {
     "name": "Alan’S Universe (2026)",
@@ -58544,8 +58544,8 @@
   "14202": {
     "name": "Our First Love (2026)",
     "last_season": 1,
-    "last_episode": 4,
-    "last_modified": 1797180330
+    "last_episode": 5,
+    "last_modified": 1797208978
   },
   "14279": {
     "name": "Wentworth: Halfway Home (2026)",
@@ -58834,5 +58834,41 @@
     "last_season": 1,
     "last_episode": 5,
     "last_modified": 1797180330
+  },
+  "15454": {
+    "name": "The Enchanting Night (2026)",
+    "last_season": 1,
+    "last_episode": 10,
+    "last_modified": 1797208978
+  },
+  "15455": {
+    "name": "The Thorn (2026)",
+    "last_season": 1,
+    "last_episode": 4,
+    "last_modified": 1797208978
+  },
+  "15456": {
+    "name": "Fire Investigator (2026)",
+    "last_season": 1,
+    "last_episode": 5,
+    "last_modified": 1797208978
+  },
+  "15457": {
+    "name": "Moon Legend (2026)",
+    "last_season": 1,
+    "last_episode": 21,
+    "last_modified": 1797208978
+  },
+  "15458": {
+    "name": "Destiny in My Hands (2026)",
+    "last_season": 1,
+    "last_episode": 12,
+    "last_modified": 1797208978
+  },
+  "15459": {
+    "name": "Hate Me Love Me (2026)",
+    "last_season": 1,
+    "last_episode": 3,
+    "last_modified": 1797208978
   }
 }
