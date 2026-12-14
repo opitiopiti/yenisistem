@@ -3406,6 +3406,9 @@
   "GO90 DİZİLERİ": [
     {"name": "CONFESS", "year": "2017"}
   ],
+  "GREAT AMERICAN PURE FLIX DİZİLERİ": [
+    {"name": "CROSSROAD SPRINGS", "year": "2025"}
+  ],
   "GTV DİZİLERİ": [
     {"name": "NO REGRETS IN LIFE", "year": "2022"}
   ],
@@ -4046,6 +4049,7 @@
     {"name": "THE KING IN LOVE", "year": "2017"},
     {"name": "THE NET IS CLOSING", "year": "2026"},
     {"name": "THE THORN", "year": "2026"},
+    {"name": "VANGUARD", "year": "2025"},
     {"name": "WHEN I MEET THE MOON", "year": "2026"},
     {"name": "YOUR THIRD", "year": "2026"}
   ],
@@ -9011,6 +9015,9 @@
     {"name": "THE WALSH SISTERS", "year": "2025"},
     {"name": "THESE SACRED VOWS", "year": "2026"}
   ],
+  "RUUTU+ DİZİLERİ": [
+    {"name": "THE LAST TO DISAPPEAR", "year": "2026"}
+  ],
   "RÍKISÚTVARPIÐ DİZİLERİ": [
     {"name": "BROT", "year": "2019"},
     {"name": "THE LAVA FIELD", "year": "2014"},
@@ -10551,6 +10558,7 @@
     {"name": "PARADISE HOTEL", "year": "2005"},
     {"name": "R.I.P. HENRY", "year": "2023"},
     {"name": "RED ELECTION", "year": "2021"},
+    {"name": "STAYER", "year": "2024"},
     {"name": "THUNDER IN MY HEART", "year": "2021"},
     {"name": "WISTING", "year": "2019"},
     {"name": "ZEBRARUMMET", "year": "2021"}
