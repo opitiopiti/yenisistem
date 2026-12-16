@@ -48176,8 +48176,8 @@
   "9098": {
     "name": "Homestead: the Series (2024)",
     "last_season": 2,
-    "last_episode": 7,
-    "last_modified": 1796837200
+    "last_episode": 8,
+    "last_modified": 1797459368
   },
   "9099": {
     "name": "Antrenör (2025) TR",
@@ -49928,8 +49928,8 @@
   "9392": {
     "name": "What A Boss Wants (2026)",
     "last_season": 1,
-    "last_episode": 10,
-    "last_modified": 1796937906
+    "last_episode": 11,
+    "last_modified": 1797459368
   },
   "9393": {
     "name": "My Secret Boyfriends (2026)",
@@ -58562,8 +58562,8 @@
   "14357": {
     "name": "Menekşe (2026) TR",
     "last_season": 1,
-    "last_episode": 7,
-    "last_modified": 1797430575
+    "last_episode": 8,
+    "last_modified": 1797459368
   },
   "14434": {
     "name": "Grifters (2026)",
@@ -59122,5 +59122,11 @@
     "last_season": 2,
     "last_episode": 39,
     "last_modified": 1797370696
+  },
+  "15886": {
+    "name": "Dog Park (2026)",
+    "last_season": 1,
+    "last_episode": 6,
+    "last_modified": 1797459368
   }
 }
