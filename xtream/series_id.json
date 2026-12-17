@@ -3523,9 +3523,9 @@
   },
   "1590": {
     "name": "Kafes (2024) TR",
-    "last_season": 1,
+    "last_season": 2,
     "last_episode": 5,
-    "last_modified": 1795688972
+    "last_modified": 1797473806
   },
   "1591": {
     "name": "Kalbinin Derinliklerinde (2024)",
@@ -4370,8 +4370,8 @@
   "1732": {
     "name": "Maxton Hall - Aramızdaki Dünya (2024)",
     "last_season": 3,
-    "last_episode": 2,
-    "last_modified": 1796880460
+    "last_episode": 4,
+    "last_modified": 1797473806
   },
   "1733": {
     "name": "Mayans M.c. (2018)",
@@ -8270,8 +8270,8 @@
   "2383": {
     "name": "Yeralti (2026)",
     "last_season": 2,
-    "last_episode": 26,
-    "last_modified": 1796909123
+    "last_episode": 27,
+    "last_modified": 1797473806
   },
   "2384": {
     "name": "Yetiş Zeynep (2021) TR",
@@ -35179,8 +35179,8 @@
   },
   "6902": {
     "name": "Sevdiğim Sensin (2026) TR",
-    "last_season": 2,
-    "last_episode": 13,
+    "last_season": 1,
+    "last_episode": 21,
     "last_modified": 1797346530
   },
   "6903": {
@@ -35942,7 +35942,7 @@
   "7029": {
     "name": "Muhtemel Aşk (2026) TR",
     "last_season": 1,
-    "last_episode": 25,
+    "last_episode": 18,
     "last_modified": 1797346530
   },
   "7030": {
@@ -36098,8 +36098,8 @@
   "7055": {
     "name": "Oyuna Devam (2025)",
     "last_season": 2,
-    "last_episode": 7,
-    "last_modified": 1796880460
+    "last_episode": 8,
+    "last_modified": 1797473806
   },
   "7056": {
     "name": "Aşk Kurbanlarının İntikamı (2025)",
@@ -41312,8 +41312,8 @@
   "7949": {
     "name": "Watch Maxton Hall - the World Between Us (2024)",
     "last_season": 3,
-    "last_episode": 2,
-    "last_modified": 1796865906
+    "last_episode": 4,
+    "last_modified": 1797473806
   },
   "7950": {
     "name": "The Artist (2025)",
@@ -49520,8 +49520,8 @@
   "9324": {
     "name": "Kirmizi Oda (2020)",
     "last_season": 2,
-    "last_episode": 17,
-    "last_modified": 1795688972
+    "last_episode": 19,
+    "last_modified": 1797473806
   },
   "9325": {
     "name": "The Flower of Evil (2020)",
@@ -59128,5 +59128,47 @@
     "last_season": 1,
     "last_episode": 6,
     "last_modified": 1797459368
+  },
+  "15964": {
+    "name": "The Scarecrow (2026)",
+    "last_season": 1,
+    "last_episode": 12,
+    "last_modified": 1797473806
+  },
+  "15965": {
+    "name": "Meleklerın Aşkı (2018)",
+    "last_season": 1,
+    "last_episode": 11,
+    "last_modified": 1797473806
+  },
+  "15966": {
+    "name": "Ulan İstanbul (2014)",
+    "last_season": 1,
+    "last_episode": 39,
+    "last_modified": 1797473806
+  },
+  "15967": {
+    "name": "Çıft Kışılık Oda (2025)",
+    "last_season": 1,
+    "last_episode": 6,
+    "last_modified": 1797473806
+  },
+  "15968": {
+    "name": "Yeryüzlerı (2019)",
+    "last_season": 6,
+    "last_episode": 17,
+    "last_modified": 1797473806
+  },
+  "15969": {
+    "name": "Elveda Rumeli (2007)",
+    "last_season": 3,
+    "last_episode": 6,
+    "last_modified": 1797473806
+  },
+  "15970": {
+    "name": "Eşkıya Dünyaya Hükümdar Olmaz (2015)",
+    "last_season": 6,
+    "last_episode": 34,
+    "last_modified": 1797473806
   }
 }
