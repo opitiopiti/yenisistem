@@ -1964,8 +1964,8 @@
   "1329": {
     "name": "Dexter: Resurrection (2025)",
     "last_season": 2,
-    "last_episode": 7,
-    "last_modified": 1797000330
+    "last_episode": 8,
+    "last_modified": 1797607971
   },
   "1330": {
     "name": "Dexter (2006)",
@@ -8246,8 +8246,8 @@
   "2379": {
     "name": "Yellowjackets (2021)",
     "last_season": 4,
-    "last_episode": 4,
-    "last_modified": 1797000330
+    "last_episode": 5,
+    "last_modified": 1797607971
   },
   "2380": {
     "name": "Yellowstone (2018)",
@@ -47036,8 +47036,8 @@
   "8906": {
     "name": "Demons' Crest (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 7,
-    "last_modified": 1797000330
+    "last_episode": 8,
+    "last_modified": 1797607971
   },
   "8907": {
     "name": "Love Me to Hurt Me (2026)",
@@ -59224,5 +59224,11 @@
     "last_season": 1,
     "last_episode": 8,
     "last_modified": 1797532999
+  },
+  "16211": {
+    "name": "Frisco King (2026)",
+    "last_season": 1,
+    "last_episode": 2,
+    "last_modified": 1797607971
   }
 }
