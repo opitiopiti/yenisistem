@@ -6,37 +6,37 @@
   "vavoo": { 
     "priority": 2, 
     "enabled": true },
-
+  
+  "vavooapp": { 
+    "priority": 2, 
+    "enabled": false },
+  
   "freeshot": { 
     "priority": 3, 
     "enabled": false },
-
-  "vavooapp": { 
-    "priority": 4, 
-    "enabled": false },
   
   "tabiyayinlari": {
-    "priority": 5, 
+    "priority": 4, 
     "enabled": true },
 
   "justintv": { 
-    "priority": 6, 
+    "priority": 5, 
     "enabled": true },
 
   "atomtv": { 
-    "priority": 7, 
+    "priority": 6, 
     "enabled": true },
 
   "giniko": { 
-    "priority": 8, 
+    "priority": 7, 
     "enabled": true },
   
   "sinewix": { 
-    "priority": 9, 
+    "priority": 8, 
     "enabled": true },
 
   "animeheavenme": { 
-    "priority": 10, 
+    "priority": 9, 
     "enabled": true },
 
   "rectv": { 
