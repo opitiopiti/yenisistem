@@ -16,6 +16,10 @@
     "enabled": true
   },
   {
+    "url": "https://raw.githubusercontent.com/opitiopiti/m3ufile/refs/heads/main/sabitm3u/vavoosabit.m3u",
+    "enabled": true
+  },
+  {
     "url": "https://raw.githubusercontent.com/opitiopiti/m3ufile/main/vavooapp.m3u",
     "enabled": false
   },
