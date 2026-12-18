@@ -11,28 +11,32 @@
     "priority": 3, 
     "enabled": false },
 
-  "tabiyayinlari": {
+  "vavooapp": { 
     "priority": 4, 
-    "enabled": true },
-
-  "justintv": { 
+    "enabled": false },
+  
+  "tabiyayinlari": {
     "priority": 5, 
     "enabled": true },
 
-  "atomtv": { 
+  "justintv": { 
     "priority": 6, 
     "enabled": true },
 
-  "giniko": { 
+  "atomtv": { 
     "priority": 7, 
+    "enabled": true },
+
+  "giniko": { 
+    "priority": 8, 
     "enabled": true },
   
   "sinewix": { 
-    "priority": 8, 
+    "priority": 9, 
     "enabled": true },
 
   "animeheavenme": { 
-    "priority": 9, 
+    "priority": 10, 
     "enabled": true },
 
   "rectv": { 
