@@ -8,8 +8,8 @@
     "enabled": true },
   
   "vavooapp": { 
-    "priority": 2, 
-    "enabled": false },
+    "priority": 3, 
+    "enabled": true },
   
   "freeshot": { 
     "priority": 3, 
