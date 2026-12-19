@@ -34682,8 +34682,8 @@
   "6817": {
     "name": "Sgt. Frog (2026) (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 11,
-    "last_modified": 1797045981
+    "last_episode": 12,
+    "last_modified": 1797651058
   },
   "6818": {
     "name": "Sorry About My Little Brothers (2026) İNGİLİZCE",
@@ -59266,5 +59266,17 @@
     "last_season": 1,
     "last_episode": 1,
     "last_modified": 1797636670
+  },
+  "16449": {
+    "name": "Karakuyu (2026) TR",
+    "last_season": 1,
+    "last_episode": 1,
+    "last_modified": 1797651058
+  },
+  "16450": {
+    "name": "Beyond Society (2026)",
+    "last_season": 1,
+    "last_episode": 3,
+    "last_modified": 1797651058
   }
 }
