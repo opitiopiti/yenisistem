@@ -3324,6 +3324,7 @@
     {"name": "CRAVING YOU", "year": "2020"},
     {"name": "ECHO OF A LETTER", "year": "2026"},
     {"name": "HATE ME LOVE ME", "year": "2026"},
+    {"name": "HEARTHUNT", "year": "2026"},
     {"name": "KISS OR KILL", "year": "2026"},
     {"name": "NOT YOURS", "year": "2026"},
     {"name": "PROJECT XY", "year": "2026"},
@@ -4065,6 +4066,9 @@
     {"name": "WHEN I MEET THE MOON", "year": "2026"},
     {"name": "YOUR THIRD", "year": "2026"},
     {"name": "YUNCHU’S VENGEANCE", "year": "2026"}
+  ],
+  "IQIYI INTERNATIONAL DİZİLERİ": [
+    {"name": "LUST", "year": "2026"}
   ],
   "IRIB TV1 DİZİLERİ": [
     {"name": "HZ. YUSUF", "year": "2009"}
@@ -7070,6 +7074,7 @@
     {"name": "RAFA", "year": "2026"},
     {"name": "RAGNAROK", "year": "2020"},
     {"name": "RAISING DION", "year": "2019"},
+    {"name": "RAISING THE CANNONS", "year": "2026"},
     {"name": "RAISING VOICES", "year": "2024"},
     {"name": "RANA NAIDU", "year": "2023"},
     {"name": "RANSOM CANYON", "year": "2025"},
@@ -9050,6 +9055,9 @@
     {"name": "THE WALSH SISTERS", "year": "2025"},
     {"name": "THESE SACRED VOWS", "year": "2026"}
   ],
+  "RUSSIA-1 DİZİLERİ": [
+    {"name": "PRINCE ANDREY", "year": "2026"}
+  ],
   "RUUTU+ DİZİLERİ": [
     {"name": "THE LAST TO DISAPPEAR", "year": "2026"}
   ],
@@ -10971,6 +10979,9 @@
   "À PUNT DİZİLERİ": [
     {"name": "CRISTO Y REY", "year": "2023"},
     {"name": "UNTAMEABLE", "year": "2023"}
+  ],
+  "КИНОПОИСК DİZİLERİ": [
+    {"name": "INYE", "year": "2024"}
   ],
   "КИОН DİZİLERİ": [
     {"name": "KILLER VACATION", "year": "2023"}
