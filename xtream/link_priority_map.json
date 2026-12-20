@@ -40,23 +40,23 @@
     "enabled": true },
 
   "rectv": { 
-    "priority": 10, 
-    "enabled": true },
-
-  "dizipod": { 
-    "priority": 11, 
-    "enabled": true },
-
-  "cortinaeaccoladed": { 
-    "priority": 12, 
-    "enabled": true },
-
-  "hlszone": { 
     "priority": 13, 
     "enabled": true },
 
-  "dizilab": { 
+  "dizipod": { 
     "priority": 14, 
+    "enabled": true },
+
+  "cortinaeaccoladed": { 
+    "priority": 11, 
+    "enabled": true },
+
+  "hlszone": { 
+    "priority": 10, 
+    "enabled": true },
+
+  "dizilab": { 
+    "priority": 12, 
     "enabled": true },
   
   "videoplays": { 
