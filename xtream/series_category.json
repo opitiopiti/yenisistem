@@ -3233,6 +3233,7 @@
     {"name": "KAMIERABI", "year": "2023"},
     {"name": "KIDNAP GAME", "year": "2026"},
     {"name": "KÔKAKU KIDÔTAI", "year": "2026"},
+    {"name": "LAST NOTE", "year": "2026"},
     {"name": "LEARNING TO LOVE", "year": "2025"},
     {"name": "LOVED ONE", "year": "2026"},
     {"name": "METALLIC ROUGE", "year": "2024"},
@@ -3404,6 +3405,7 @@
   "GMM25 DİZİLERİ": [
     {"name": "BAD BUDDY", "year": "2021"},
     {"name": "I WILL ALWAYS SAVE YOU", "year": "2026"},
+    {"name": "KISS ME, REMEMBER?", "year": "2026"},
     {"name": "LOVE YOU TEACHER", "year": "2026"},
     {"name": "MATCH POINT", "year": "2026"},
     {"name": "MOONSHADOW", "year": "2026"},
@@ -4749,6 +4751,7 @@
     {"name": "BLOSSOM THROUGH THE CLOUD", "year": "2026"},
     {"name": "FATE BEYOND SCRIPT", "year": "2026"},
     {"name": "FIREWORKS OF MY HEART", "year": "2023"},
+    {"name": "GRAVITY OF HER", "year": "2026"},
     {"name": "LOVE FOR YOU", "year": "2026"},
     {"name": "ONLY FOR LOVE", "year": "2022"},
     {"name": "ONLY FOR LOVE", "year": "2023"},
@@ -8472,6 +8475,7 @@
     {"name": "TUT", "year": "2015"},
     {"name": "TWIN PEAKS", "year": "1990"},
     {"name": "TWO YEARS LATER", "year": "2026"},
+    {"name": "TYLER PERRY’S DIVORCED SISTAS", "year": "2025"},
     {"name": "WACO", "year": "2018"},
     {"name": "WEEDS", "year": "2005"},
     {"name": "WHO THE HELL IS HAMISH?", "year": "2026"},
@@ -9737,6 +9741,7 @@
     {"name": "FATE CHOOSES YOU", "year": "2026"},
     {"name": "FLAVORFUL ORIGINS", "year": "2019"},
     {"name": "HER MAJESTY", "year": "2025"},
+    {"name": "HERE WE BELONG", "year": "2026"},
     {"name": "LIAO ZHAI", "year": "2026"},
     {"name": "LIVE IN THIS MOMENT", "year": "2026"},
     {"name": "LOVE AFTER DIVORCE", "year": "2021"},
@@ -10653,6 +10658,9 @@
     {"name": "HELL BARRISTER", "year": "2026"},
     {"name": "MAKE IT RIGHT", "year": "2026"},
     {"name": "THE RULES", "year": "2026"}
+  ],
+  "VIUTV DİZİLERİ": [
+    {"name": "LONG VACATION", "year": "2026"}
   ],
   "VIVA ONE DİZİLERİ": [
     {"name": "FIGHT FOR MY WAY", "year": "2026"},
