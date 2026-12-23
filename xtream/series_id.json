@@ -932,8 +932,8 @@
   "1156": {
     "name": "Beast Games (2024)",
     "last_season": 3,
-    "last_episode": 3,
-    "last_modified": 1797430575
+    "last_episode": 5,
+    "last_modified": 1798025792
   },
   "1157": {
     "name": "Beauty in Black (2024)",
@@ -6182,8 +6182,8 @@
   "2035": {
     "name": "Stick (2025)",
     "last_season": 2,
-    "last_episode": 8,
-    "last_modified": 1797430575
+    "last_episode": 9,
+    "last_modified": 1798025792
   },
   "2036": {
     "name": "Still Shining (2026)",
@@ -10538,8 +10538,8 @@
   "2761": {
     "name": "Bad Monkey (2024)",
     "last_season": 2,
-    "last_episode": 3,
-    "last_modified": 1797430575
+    "last_episode": 4,
+    "last_modified": 1798025792
   },
   "2762": {
     "name": "Bad Signal: the Series (2021)",
@@ -34916,8 +34916,8 @@
   "6856": {
     "name": "Nocturne (2026)",
     "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1797576157
+    "last_episode": 10,
+    "last_modified": 1798025792
   },
   "6857": {
     "name": "Obsess (2026)",
@@ -59410,5 +59410,11 @@
     "last_season": 3,
     "last_episode": 1,
     "last_modified": 1798009434
+  },
+  "17012": {
+    "name": "Like A Second Mother (2026)",
+    "last_season": 1,
+    "last_episode": 13,
+    "last_modified": 1798025792
   }
 }
