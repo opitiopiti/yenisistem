@@ -7262,8 +7262,8 @@
   "2215": {
     "name": "The Simpsons (1989)",
     "last_season": 38,
-    "last_episode": 11,
-    "last_modified": 1797430575
+    "last_episode": 12,
+    "last_modified": 1798009434
   },
   "2216": {
     "name": "The Society (2019)",
@@ -37610,8 +37610,8 @@
   "7322": {
     "name": "The Chosen (2019)",
     "last_season": 6,
-    "last_episode": 6,
-    "last_modified": 1796620958
+    "last_episode": 7,
+    "last_modified": 1798009434
   },
   "7323": {
     "name": "Karanlığın Ötesinde (2019)",
@@ -38960,14 +38960,14 @@
   "7556": {
     "name": "Anne Yarisi (2026)",
     "last_season": 1,
-    "last_episode": 12,
-    "last_modified": 1797430575
+    "last_episode": 13,
+    "last_modified": 1798009434
   },
   "7557": {
     "name": "Tuzlu Kahve (2026) TR",
     "last_season": 1,
-    "last_episode": 15,
-    "last_modified": 1797430575
+    "last_episode": 16,
+    "last_modified": 1798009434
   },
   "7558": {
     "name": "Başkalarının Hayatı (2026) TR",
@@ -48871,9 +48871,9 @@
   },
   "9214": {
     "name": "Anne Rices Mayfair Witches (2023)",
-    "last_season": 2,
-    "last_episode": 8,
-    "last_modified": 1797980609
+    "last_season": 3,
+    "last_episode": 1,
+    "last_modified": 1798009434
   },
   "9215": {
     "name": "Trom (2022)",
@@ -58010,8 +58010,8 @@
   "12326": {
     "name": "Susuz Yaz (2026) TR",
     "last_season": 1,
-    "last_episode": 3,
-    "last_modified": 1797430575
+    "last_episode": 4,
+    "last_modified": 1798009434
   },
   "12327": {
     "name": "Collect & Praise (2026)",
@@ -58562,8 +58562,8 @@
   "14357": {
     "name": "Menekşe (2026) TR",
     "last_season": 1,
-    "last_episode": 11,
-    "last_modified": 1797951792
+    "last_episode": 12,
+    "last_modified": 1798009434
   },
   "14434": {
     "name": "Grifters (2026)",
@@ -59404,5 +59404,11 @@
     "last_season": 1,
     "last_episode": 1,
     "last_modified": 1797951792
+  },
+  "16934": {
+    "name": "Anne Rice’S Mayfair Witches (2023)",
+    "last_season": 3,
+    "last_episode": 1,
+    "last_modified": 1798009434
   }
 }
