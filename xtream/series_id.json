@@ -36343,9 +36343,9 @@
   },
   "7097": {
     "name": "Çırak (2024)",
-    "last_season": 1,
+    "last_season": 2,
     "last_episode": 10,
-    "last_modified": 1795688972
+    "last_modified": 1798083410
   },
   "7098": {
     "name": "Nautilus (2024)",
@@ -48554,8 +48554,8 @@
   "9161": {
     "name": "Mehmed: Fetihler Sultani (2024)",
     "last_season": 4,
-    "last_episode": 12,
-    "last_modified": 1797430575
+    "last_episode": 13,
+    "last_modified": 1798083410
   },
   "9162": {
     "name": "Such Brave Girls (2023)",
@@ -59422,5 +59422,29 @@
     "last_season": 1,
     "last_episode": 1,
     "last_modified": 1798054564
+  },
+  "17168": {
+    "name": "The Secret Diary of Adrian Mole Aged 13¾ (2026)",
+    "last_season": 1,
+    "last_episode": 9,
+    "last_modified": 1798083410
+  },
+  "17169": {
+    "name": "A Monster Uncovered (2026)",
+    "last_season": 1,
+    "last_episode": 4,
+    "last_modified": 1798083410
+  },
+  "17170": {
+    "name": "Caldas: El Último Barco (2026)",
+    "last_season": 1,
+    "last_episode": 6,
+    "last_modified": 1798083410
+  },
+  "17171": {
+    "name": "The Unreal (2024)",
+    "last_season": 3,
+    "last_episode": 4,
+    "last_modified": 1798083410
   }
 }
