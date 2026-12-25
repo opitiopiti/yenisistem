@@ -8246,8 +8246,8 @@
   "2379": {
     "name": "Yellowjackets (2021)",
     "last_season": 4,
-    "last_episode": 5,
-    "last_modified": 1797607971
+    "last_episode": 6,
+    "last_modified": 1798200192
   },
   "2380": {
     "name": "Yellowstone (2018)",
@@ -59476,5 +59476,17 @@
     "last_season": 1,
     "last_episode": 3,
     "last_modified": 1798184217
+  },
+  "17408": {
+    "name": "Harry Potter ve Felsefe Taşı Hbo Max (2026)",
+    "last_season": 1,
+    "last_episode": 2,
+    "last_modified": 1798200192
+  },
+  "17409": {
+    "name": "Harry Potter (2026)",
+    "last_season": 1,
+    "last_episode": 2,
+    "last_modified": 1798200192
   }
 }
