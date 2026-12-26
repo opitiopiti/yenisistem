@@ -3333,6 +3333,7 @@
     {"name": "HATE ME LOVE ME", "year": "2026"},
     {"name": "HEARTHUNT", "year": "2026"},
     {"name": "KISS OR KILL", "year": "2026"},
+    {"name": "LOVE WARRIORS", "year": "2026"},
     {"name": "NOT YOURS", "year": "2026"},
     {"name": "PROJECT XY", "year": "2026"},
     {"name": "TAMED", "year": "2026"},
@@ -4826,6 +4827,7 @@
     {"name": "OH! MASTER", "year": "2021"},
     {"name": "OLD SCHOOL INTERN", "year": "2020"},
     {"name": "ON THE VERGE OF INSANITY", "year": "2021"},
+    {"name": "ON YOUR GROUND", "year": "2026"},
     {"name": "ONE MORE HAPPY ENDING", "year": "2016"},
     {"name": "ONE SPRING NIGHT", "year": "2019"},
     {"name": "PARTNERS FOR JUSTICE", "year": "2018"},
@@ -9707,7 +9709,8 @@
     {"name": "氷の城壁", "year": "2026"}
   ],
   "TELASA DİZİLERİ": [
-    {"name": "MY CUTENESS IS ABOUT TO EXPIRE!?", "year": "2022"}
+    {"name": "MY CUTENESS IS ABOUT TO EXPIRE!?", "year": "2022"},
+    {"name": "OJISAN AND THE FLOWER BOY", "year": "2026"}
   ],
   "TELECINCO DİZİLERİ": [
     {"name": "DRUG SQUAD: COSTA DEL SOL", "year": "2019"},
