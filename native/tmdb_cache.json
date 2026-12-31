@@ -394647,5 +394647,25 @@
       ]
     },
     "metadata_updated": 1798735423
+  },
+  "tv:18764": {
+    "fingerprint": [
+      "The Fledgling Demon Lord'S Starter Shop (2027) İNGİLİZCE",
+      null,
+      "image.php"
+    ],
+    "tmdb_id": null,
+    "checked": 1798743846,
+    "match_version": 3
+  },
+  "tv:18763": {
+    "fingerprint": [
+      "Monogatari Series Off & Monster Season: Karen Ogre (2026) İNGİLİZCE",
+      null,
+      "image.php"
+    ],
+    "tmdb_id": null,
+    "checked": 1798743846,
+    "match_version": 3
   }
 }
