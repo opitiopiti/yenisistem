@@ -339792,7 +339792,7 @@
         "Suç"
       ]
     },
-    "metadata_updated": 1798108326
+    "metadata_updated": 1798735421
   },
   "tv:7082": {
     "fingerprint": [
@@ -394581,5 +394581,71 @@
     "tmdb_id": null,
     "checked": 1798729432,
     "match_version": 3
+  },
+  "tv:18123": {
+    "fingerprint": [
+      "Atiye",
+      2019,
+      "lQasevgdY0sEc4KHWmIWAxxdM1J.jpg"
+    ],
+    "tmdb_id": 96348,
+    "checked": 1798735414,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/23hcx6YvPrmEgQWAA0ZFyXL9jh3.jpg",
+      "backdrop_path": "/tOvVG4uigMTTZiZdUeNMd1BA22U.jpg",
+      "rating": 7.362,
+      "vote_count": 213,
+      "overview": "Atiye, genç ve güzel bir ressamdır. Ailesi ve sevgilisi Ozan’la mutlu bir hayatı olan Atiye, dünyanın en eski tapınaklarından olan Göbeklitepe’ye bir ziyaret gerçekleştirir. Atiye’nin bölgede yaptığı gezi sırdasında, Erhan adındaki bir arkeolog, Atiye ile Göbeklitepe arasında mistik bir bağlantı olduğuna dair bir sembol keşfeder. Bu olayın peşini bırakmayan ve irdelemeye başlayan Atiye, geçmişin izlerini de bulmaya çalışır ve kendisine bambaşka bir yol çizer. Atiye, geçmişi kovaladıkça ve yeni detaylara ulaştıkça, geçmişle geleceği, gerçek ile ruhani olayları birbirinden ayırt edememeye başlar.",
+      "genres": [
+        "Gizem",
+        "Dram",
+        "Bilim Kurgu & Fantazi"
+      ]
+    },
+    "metadata_updated": 1798735415
+  },
+  "tv:18127": {
+    "fingerprint": [
+      "Gassal",
+      2024,
+      "7Xaw2vjMEn6KyENB6JksVrXIq8W.jpg"
+    ],
+    "tmdb_id": 280030,
+    "checked": 1798735415,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/dvTFLhkIlCJaaDi32MxG7ke4vv1.jpg",
+      "backdrop_path": "/6YMuWmlXKQkhQ0FiwDo9zmIsnEb.jpg",
+      "rating": 8.047,
+      "vote_count": 43,
+      "overview": "Otuzlu yaşlarında bir gassal olan Baki, toplumdan kendini soyutlamaktan memnun ve içine kapanık bir adamdır. Ancak ölümle yüz yüze gelmesiyle aklına rahatsız edici bir soru takılır: Öldükten sonra naaşını kim yıkayacaktır? Bu farkındalık bir dizi mizahi serüvenin kapısını aralar.",
+      "genres": [
+        "Dram",
+        "Komedi"
+      ]
+    },
+    "metadata_updated": 1798735415
+  },
+  "tv:15616": {
+    "fingerprint": [
+      "Eşref Tek",
+      2026,
+      "g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg"
+    ],
+    "tmdb_id": 337372,
+    "checked": 1798735423,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "backdrop_path": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "rating": 8.983,
+      "vote_count": 59,
+      "overview": "Eşref Tek, Eşref'in suç dünyasına adım attığı ilk yıllara ve Kadir ile kurduğu ittifaka odaklanır. Dizi, Eşref'i gelecekteki hâline dönüştüren geçmişini, seçimlerini ve ilişkilerini anlatır.",
+      "genres": [
+        "Dram"
+      ]
+    },
+    "metadata_updated": 1798735423
   }
 }
