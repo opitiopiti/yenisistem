@@ -1484,8 +1484,8 @@
   "1249": {
     "name": "Carl Hiaasen'S Bad Monkey (2024)",
     "last_season": 2,
-    "last_episode": 4,
-    "last_modified": 1798487330
+    "last_episode": 5,
+    "last_modified": 1798729329
   },
   "1250": {
     "name": "Carnivale (2003)",
@@ -59944,5 +59944,11 @@
     "last_season": 1,
     "last_episode": 2,
     "last_modified": 1798686117
+  },
+  "18691": {
+    "name": "Star Gate (2027) İNGİLİZCE",
+    "last_season": 1,
+    "last_episode": 2,
+    "last_modified": 1798729329
   }
 }
