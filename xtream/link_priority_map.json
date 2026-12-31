@@ -97,7 +97,7 @@
 
   "setfilmizle": { 
     "priority": 23, 
-    "enabled": true },
+    "enabled": false },
 
   "dizilab2": { 
     "priority": 24, 
