@@ -1,0 +1,137 @@
+{
+  "m3utoken": {
+    "priority": 1, 
+    "enabled": true },
+
+  "vavoo": { 
+    "priority": 2, 
+    "enabled": true },
+
+  "vavoo_302": { 
+    "priority": 2, 
+    "enabled": true },
+  
+  "vavooapp": { 
+    "priority": 3, 
+    "enabled": true },
+  
+  "freeshot": { 
+    "priority": 3, 
+    "enabled": false },
+  
+  "tabiyayinlari": {
+    "priority": 4, 
+    "enabled": true },
+
+  "justintv": { 
+    "priority": 5, 
+    "enabled": true },
+
+  "atomtv": { 
+    "priority": 6, 
+    "enabled": true },
+
+  "giniko": { 
+    "priority": 7, 
+    "enabled": true },
+  
+  "sinewix": { 
+    "priority": 8, 
+    "enabled": true },
+
+  "animeheavenme": { 
+    "priority": 9, 
+    "enabled": true },
+
+  "rectv": { 
+    "priority": 13, 
+    "enabled": true },
+
+  "dizipod": { 
+    "priority": 14, 
+    "enabled": true },
+
+  "cortinaeaccoladed": { 
+    "priority": 11, 
+    "enabled": true },
+
+  "hlszone": { 
+    "priority": 10, 
+    "enabled": true },
+
+  "dizilab": { 
+    "priority": 12, 
+    "enabled": true },
+  
+  "videoplays": { 
+    "priority": 15, 
+    "enabled": false },
+  
+  "imagestoo": { 
+    "priority": 16, 
+    "enabled": true },
+
+  "diziroom": { 
+    "priority": 17, 
+    "enabled": false },
+
+  "vidmixi": { 
+    "priority": 18, 
+    "enabled": true },
+  
+  "filmekseni": { 
+    "priority": 19, 
+    "enabled": true },
+
+  "okru": { 
+    "priority": 20, 
+    "enabled": true },
+
+  "diziyou": { 
+    "priority": 21, 
+    "enabled": true },
+
+  "videopark": { 
+    "priority": 22, 
+    "enabled": true },
+
+  "setfilmizle": { 
+    "priority": 23, 
+    "enabled": true },
+
+  "dizilab2": { 
+    "priority": 24, 
+    "enabled": true },
+
+  "dizibal": { 
+    "priority": 25, 
+    "enabled": true },
+
+  "dosyaload": { 
+    "priority": 26, 
+    "enabled": true },
+  
+  "denge": { 
+    "priority": 27, 
+    "enabled": true },
+
+  "vixolity": { 
+    "priority": 28, 
+    "enabled": true },
+
+  "hdplayersystem": { 
+    "priority": 99, 
+    "enabled": false },
+  
+  "canlidizi": { 
+    "priority": 98, 
+    "enabled": false },
+
+  "mediafire": { 
+    "priority": 10101, 
+    "enabled": false },
+  
+  "sibnet": { 
+    "priority": 545454, 
+    "enabled": false }
+}
