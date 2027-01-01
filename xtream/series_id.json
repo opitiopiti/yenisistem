@@ -3740,8 +3740,8 @@
   "1626": {
     "name": "Konuşanlar (2020) TR",
     "last_season": 7,
-    "last_episode": 13,
-    "last_modified": 1798487330
+    "last_episode": 14,
+    "last_modified": 1798815861
   },
   "1627": {
     "name": "Kopyacı Katil (2023)",
@@ -4760,8 +4760,8 @@
   "1797": {
     "name": "Nemlizade (2023) TR",
     "last_season": 7,
-    "last_episode": 4,
-    "last_modified": 1798487330
+    "last_episode": 5,
+    "last_modified": 1798815861
   },
   "1798": {
     "name": "Newtopia (2025)",
@@ -8246,8 +8246,8 @@
   "2379": {
     "name": "Yellowjackets (2021)",
     "last_season": 4,
-    "last_episode": 6,
-    "last_modified": 1798487330
+    "last_episode": 7,
+    "last_modified": 1798815861
   },
   "2380": {
     "name": "Yellowstone (2018)",
@@ -47036,8 +47036,8 @@
   "8906": {
     "name": "Demons' Crest (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1798214618
+    "last_episode": 10,
+    "last_modified": 1798815861
   },
   "8907": {
     "name": "Love Me to Hurt Me (2026)",
@@ -59228,8 +59228,8 @@
   "16211": {
     "name": "Frisco King (2026)",
     "last_season": 1,
-    "last_episode": 3,
-    "last_modified": 1798229772
+    "last_episode": 4,
+    "last_modified": 1798815861
   },
   "16289": {
     "name": "Living the Dream (2026)",
@@ -59962,5 +59962,41 @@
     "last_season": 1,
     "last_episode": 1,
     "last_modified": 1798743754
+  },
+  "18836": {
+    "name": "The Day (2026)",
+    "last_season": 1,
+    "last_episode": 12,
+    "last_modified": 1798815861
+  },
+  "18837": {
+    "name": "Mrbeast: Epic Adventures! (2026)",
+    "last_season": 1,
+    "last_episode": 13,
+    "last_modified": 1798815861
+  },
+  "18838": {
+    "name": "P-Valley (2020)",
+    "last_season": 3,
+    "last_episode": 6,
+    "last_modified": 1798815861
+  },
+  "18839": {
+    "name": "Mystic (2020)",
+    "last_season": 2,
+    "last_episode": 8,
+    "last_modified": 1798815861
+  },
+  "18840": {
+    "name": "Mocro Maffia (2018)",
+    "last_season": 6,
+    "last_episode": 8,
+    "last_modified": 1798815861
+  },
+  "18841": {
+    "name": "Squinters (2018)",
+    "last_season": 2,
+    "last_episode": 6,
+    "last_modified": 1798815861
   }
 }
