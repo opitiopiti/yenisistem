@@ -393958,7 +393958,7 @@
       "harry-potter-ve-felsefe-tasi-hbo-max-poster.jpg"
     ],
     "tmdb_id": null,
-    "checked": 1798553465,
+    "checked": 1798815952,
     "match_version": 3
   },
   "movie:9836": {
@@ -394689,5 +394689,135 @@
       ]
     },
     "metadata_updated": 1798782244
+  },
+  "tv:18840": {
+    "fingerprint": [
+      "Mocro Maffia",
+      2018,
+      "iM6tRt7VQ6p6yqnpBkwb8zZmprC.jpg"
+    ],
+    "tmdb_id": 83062,
+    "checked": 1798815952,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/iM6tRt7VQ6p6yqnpBkwb8zZmprC.jpg",
+      "backdrop_path": "/52YPN3cHpj5cgCCJrsO1bckoUK5.jpg",
+      "rating": 7.833,
+      "vote_count": 39,
+      "overview": "",
+      "genres": [
+        "Suç",
+        "Aksiyon & Macera"
+      ]
+    },
+    "metadata_updated": 1798815952
+  },
+  "tv:18838": {
+    "fingerprint": [
+      "P-Valley",
+      2020,
+      "hzPPQDIQ0enPkJj9ufCGJtgi570.jpg"
+    ],
+    "tmdb_id": 87017,
+    "checked": 1798815952,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/hzPPQDIQ0enPkJj9ufCGJtgi570.jpg",
+      "backdrop_path": "/avxfLMaYaJkCHhTz6nRA3Ugp3Qj.jpg",
+      "rating": 7.5,
+      "vote_count": 264,
+      "overview": "",
+      "genres": [
+        "Dram",
+        "Suç"
+      ]
+    },
+    "metadata_updated": 1798815952
+  },
+  "tv:18841": {
+    "fingerprint": [
+      "Squinters",
+      2018,
+      "qsXcZdfSXUlbaFV6waYwg7JOUOp.jpg"
+    ],
+    "tmdb_id": 76936,
+    "checked": 1798815952,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/qsXcZdfSXUlbaFV6waYwg7JOUOp.jpg",
+      "backdrop_path": "/2oud4KMdCItVOuwBn9Bv4DSJi0U.jpg",
+      "rating": 4.0,
+      "vote_count": 6,
+      "overview": "",
+      "genres": [
+        "Komedi"
+      ]
+    },
+    "metadata_updated": 1798815952
+  },
+  "tv:18837": {
+    "fingerprint": [
+      "Mrbeast: Epic Adventures!",
+      2026,
+      "oputqZzvoesRu5l4kcalJTsxEG8.jpg"
+    ],
+    "tmdb_id": 311375,
+    "checked": 1798815952,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/oputqZzvoesRu5l4kcalJTsxEG8.jpg",
+      "backdrop_path": "/dWbjhcewQeeCmyorWV8jjg0ZmZY.jpg",
+      "rating": 3.5,
+      "vote_count": 2,
+      "overview": "",
+      "genres": [
+        "Gerçeklik"
+      ]
+    },
+    "metadata_updated": 1798815952
+  },
+  "tv:18839": {
+    "fingerprint": [
+      "Mystic",
+      2020,
+      "vL5gaFnc6c6TGKnctpqheMThVNQ.jpg"
+    ],
+    "tmdb_id": 115101,
+    "checked": 1798815952,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/vL5gaFnc6c6TGKnctpqheMThVNQ.jpg",
+      "backdrop_path": "/iMqEC5wzFzYjDJ7Ru5CW2WNVOfk.jpg",
+      "rating": 7.6,
+      "vote_count": 10,
+      "overview": "",
+      "genres": [
+        "Aile",
+        "Dram",
+        "Aksiyon & Macera"
+      ]
+    },
+    "metadata_updated": 1798815952
+  },
+  "tv:18836": {
+    "fingerprint": [
+      "The Day",
+      2026,
+      "6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg"
+    ],
+    "tmdb_id": 339650,
+    "checked": 1798815952,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
+      "backdrop_path": "/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+      "rating": 5.7,
+      "vote_count": 3,
+      "overview": "",
+      "genres": [
+        "Dram"
+      ]
+    },
+    "metadata_updated": 1798815952
   }
 }
