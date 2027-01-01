@@ -23065,9 +23065,9 @@
   },
   "4872": {
     "name": "Old Dog, New Tricks (2025)",
-    "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1795688972
+    "last_season": 2,
+    "last_episode": 10,
+    "last_modified": 1798830761
   },
   "4873": {
     "name": "Old School Intern (2020)",
@@ -50072,8 +50072,8 @@
   "9416": {
     "name": "Devils Crest (2026)",
     "last_season": 1,
-    "last_episode": 9,
-    "last_modified": 1798487330
+    "last_episode": 10,
+    "last_modified": 1798830761
   },
   "9417": {
     "name": "Happy Anding (0000)",
@@ -59998,5 +59998,29 @@
     "last_season": 2,
     "last_episode": 6,
     "last_modified": 1798815861
+  },
+  "18913": {
+    "name": "In A World Full of Zombies I'M the Only One Who Doesn'T Get Attacked (2027) İNGİLİZCE",
+    "last_season": 1,
+    "last_episode": 1,
+    "last_modified": 1798830761
+  },
+  "18914": {
+    "name": "The Final-Boss Prince Is Somehow Obsessed With the Chubby Villainess: Reincarnated Me (2027) İNGİLİZCE",
+    "last_season": 1,
+    "last_episode": 1,
+    "last_modified": 1798830761
+  },
+  "18915": {
+    "name": "The Twin (2027)",
+    "last_season": 1,
+    "last_episode": 6,
+    "last_modified": 1798830761
+  },
+  "18916": {
+    "name": "Bi' Dinle (2026)",
+    "last_season": 1,
+    "last_episode": 10,
+    "last_modified": 1798830761
   }
 }
