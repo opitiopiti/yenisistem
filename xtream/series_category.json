@@ -189,6 +189,7 @@
     {"name": "SIGNS", "year": "2018"},
     {"name": "SINGLE PARENTS", "year": "2018"},
     {"name": "SOMEWHERE BETWEEN", "year": "2017"},
+    {"name": "SQUINTERS", "year": "2018"},
     {"name": "STATELESS", "year": "2020"},
     {"name": "STATION 19", "year": "2018"},
     {"name": "STEPHEN KING’S KINGDOM HOSPITAL", "year": "2004"},
@@ -586,6 +587,7 @@
     {"name": "MOTORHEADS", "year": "2025"},
     {"name": "MOZART IN THE JUNGLE", "year": "2014"},
     {"name": "MR. & MRS. SMITH", "year": "2024"},
+    {"name": "MRBEAST: EPIC ADVENTURES!", "year": "2026"},
     {"name": "MUHTEŞEM BAYAN MAISEL", "year": "2017"},
     {"name": "MUHTEŞEM BAYAN MAİSEL", "year": "2017"},
     {"name": "MUMBAI DIARIES", "year": "2021"},
@@ -1695,6 +1697,7 @@
     {"name": "MRS WILSON", "year": "2018"},
     {"name": "MURDER IS EASY", "year": "2023"},
     {"name": "MY FAMILY", "year": "2022"},
+    {"name": "MYSTIC", "year": "2020"},
     {"name": "NEW BLOOD", "year": "2016"},
     {"name": "NIGHTSLEEPER", "year": "2024"},
     {"name": "NORMAL PEOPLE", "year": "2020"},
@@ -8481,6 +8484,7 @@
     {"name": "THE CHEMISTRY OF DEATH", "year": "2023"},
     {"name": "THE CHI", "year": "2018"},
     {"name": "THE CROW GIRL", "year": "2025"},
+    {"name": "THE DAY", "year": "2026"},
     {"name": "THE DOLL FACTORY", "year": "2023"},
     {"name": "THE EX-WIFE", "year": "2022"},
     {"name": "THE FIRST LADY", "year": "2022"},
@@ -9551,6 +9555,7 @@
     {"name": "OUTLANDER", "year": "1945"},
     {"name": "OUTLANDER", "year": "2014"},
     {"name": "OUTLANDER: BLOOD OF MY BLOOD", "year": "2025"},
+    {"name": "P-VALLEY", "year": "2020"},
     {"name": "POWER", "year": "2014"},
     {"name": "POWER BOOK II: GHOST", "year": "2020"},
     {"name": "POWER BOOK III: RAISING KANAN", "year": "2021"},
@@ -10676,6 +10681,9 @@
     {"name": "THUNDER IN MY HEART", "year": "2021"},
     {"name": "WISTING", "year": "2019"},
     {"name": "ZEBRARUMMET", "year": "2021"}
+  ],
+  "VIDEOLAND DİZİLERİ": [
+    {"name": "MOCRO MAFFIA", "year": "2018"}
   ],
   "VIDIO DİZİLERİ": [
     {"name": "KATARSIS", "year": "2023"}
