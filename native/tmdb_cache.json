@@ -394819,5 +394819,229 @@
       ]
     },
     "metadata_updated": 1798815952
+  },
+  "movie:9847": {
+    "fingerprint": [
+      "Perfectly Imperfect",
+      2026,
+      "qo3KUNbQGhXr1JVyFFNkINy5mGt.jpg"
+    ],
+    "tmdb_id": 1337055,
+    "checked": 1798821792,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/qo3KUNbQGhXr1JVyFFNkINy5mGt.jpg",
+      "backdrop_path": "/eNdXEzKkAxVFFLsW2GQgNPjyW3w.jpg",
+      "rating": 0.0,
+      "vote_count": 0,
+      "overview": "",
+      "genres": [
+        "Komedi",
+        "Romantik"
+      ]
+    },
+    "metadata_updated": 1798821792
+  },
+  "movie:9853": {
+    "fingerprint": [
+      "Elif Ana",
+      2022,
+      "imjiKefOPzr7HcoQKjA3eEPXXv0.jpg"
+    ],
+    "tmdb_id": 1050164,
+    "checked": 1798821792,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/imjiKefOPzr7HcoQKjA3eEPXXv0.jpg",
+      "backdrop_path": "/xpwM9Y5KnVTqQuZHIOEXVjAuVzp.jpg",
+      "rating": 5.5,
+      "vote_count": 3,
+      "overview": "Elif Ana keramet sahibi, geleceği önceden sezen ermiş bir kadındır. Daha çocukken bile evden kaçar, günlerce dağlarda, mağaralarda yaşarmış. Alevilikte “analık-dedelik” kan bağı ile aktarılır ama Elif Ana o soy ağacından olmamasına rağmen “analık” ünvanını almış birisidir. Ömrü boyunca herkese iyilik yapan biridir. Öyle ki çevresinde iyilik meleği olarak isimlendirilir. Darda olan, hastalığı olan, iç sıkıntısı olan, çocuğu olmayan Elif Ana’nın yanına koşar. Elif Ana da onlara şifa olur. Ne var ki herkese iyilik yapan bu kadın ömrünün sonunda dünyanın en büyük kötülüğünü görür.",
+      "genres": [
+        "Dram"
+      ]
+    },
+    "metadata_updated": 1798821793
+  },
+  "movie:9846": {
+    "fingerprint": [
+      "Lilo & Scratch",
+      2026,
+      "5s1QbCZF1W8B2sWTC3MLUwfkK2x.jpg"
+    ],
+    "tmdb_id": 1720486,
+    "checked": 1798821792,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/5s1QbCZF1W8B2sWTC3MLUwfkK2x.jpg",
+      "backdrop_path": "/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
+      "rating": 6.8,
+      "vote_count": 17,
+      "overview": "",
+      "genres": [
+        "Animasyon",
+        "Komedi",
+        "Aile",
+        "Bilim-Kurgu"
+      ]
+    },
+    "metadata_updated": 1798821793
+  },
+  "movie:9849": {
+    "fingerprint": [
+      "Short Circuit 2",
+      1988,
+      "vXzkNsPEA59EON5PMVXsURe8o67.jpg"
+    ],
+    "tmdb_id": 11966,
+    "checked": 1798821793,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/vXzkNsPEA59EON5PMVXsURe8o67.jpg",
+      "backdrop_path": "/yHiu96qz7EFf4O7YcnLHdxQp1jD.jpg",
+      "rating": 6.243,
+      "vote_count": 721,
+      "overview": "Askeri bir deney robotu olan 5 numara, yıldırım çarpmasından sonra dönüşüm geçirerek, zeki bir organizma gibi hareket etmeye başlar.Serinin 2. filminde Robot Johnny Five şehre gelir ve kendi amaçları için onu isteyen suçlular tarafından yönlendirilir.",
+      "genres": [
+        "Komedi",
+        "Aile",
+        "Bilim-Kurgu",
+        "Dram"
+      ]
+    },
+    "metadata_updated": 1798821793
+  },
+  "movie:9845": {
+    "fingerprint": [
+      "Vlny",
+      2024,
+      "by8522UxsaqhM09QmlcmTObygAw.jpg"
+    ],
+    "tmdb_id": 1251621,
+    "checked": 1798821793,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/by8522UxsaqhM09QmlcmTObygAw.jpg",
+      "backdrop_path": "/6p0ZlZW4wp7nUOGEZgO6lxyswdi.jpg",
+      "rating": 7.377,
+      "vote_count": 81,
+      "overview": "",
+      "genres": [
+        "Gerilim",
+        "Dram",
+        "Tarih"
+      ]
+    },
+    "metadata_updated": 1798821793
+  },
+  "movie:9851": {
+    "fingerprint": [
+      "Adak",
+      1980,
+      "d26KZSc4BfpYGWKZY28pnu73iSA.jpg"
+    ],
+    "tmdb_id": 484116,
+    "checked": 1798821793,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/d26KZSc4BfpYGWKZY28pnu73iSA.jpg",
+      "backdrop_path": "/mSfffmc0IMj7CFCn2rJZwbyW618.jpg",
+      "rating": 8.0,
+      "vote_count": 5,
+      "overview": "Yoksul Müslüm sevdiği kızı, Gülbahar'ı kaçırır ve iki sevgili evlenip küçük bir kasabaya taşınırlar. Geçim sıkıntısı çeken çift için yaşamak günden güne zorlaşmaktadır. Bir süre sonra iyice sıkıntıya düşen Müslüm, daha fazla para kazanabilmek için başka bir şehre işçi olarak gider. Burada birlikte çalıştığı toprak işçilerinden birinin altını çalınır ve bir talihsizlik sonucunda suçlu bulunan Müslüm hapse düşer. İnançlı ve dini değerlerine bağlı bir adam olan Müslüm bu dertten başını kurtarabilmek için Tanrı'ya adak adar. Eğer ki suçlu olmadığı tespit edilirse ilk doğacak çocuğunu kurban edecektir. Nitekim gerçek suçlu ortaya çıkar ve Müslüm köyüne geri döner. Burada karısını hamile bulan çaresiz adam adak sözünü hatırlar...",
+      "genres": [
+        "Dram",
+        "Belgesel"
+      ]
+    },
+    "metadata_updated": 1798821793
+  },
+  "movie:9850": {
+    "fingerprint": [
+      "Kara Murat: Devler Savaşıyor",
+      1978,
+      "504NSpvXhQu5ke1P0Uy3C4nI92S.jpg"
+    ],
+    "tmdb_id": 453114,
+    "checked": 1798821793,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/504NSpvXhQu5ke1P0Uy3C4nI92S.jpg",
+      "backdrop_path": "/jc27g6OxMoykbItCwAOn5aSUGCm.jpg",
+      "rating": 6.2,
+      "vote_count": 17,
+      "overview": "Fatih Sultan Mehmet Mora kentinin başsız kaldığını öğrenir. Mora’da karışıklık başgöstermiştir. Rum Kani Paşa bu karışıklığın nedeni olarak sadrazamı suçlar. Kara Murat ise Rum Kani Paşa’nın sadrazamın yerinde gözü olduğu için iftira attığını, bunun doğru olmadığını ileri sürer. Fatih Sultan Mehmet bu sözler üzerine Kara Murat için ölüm fermanı çıkarır.",
+      "genres": [
+        "Aksiyon"
+      ]
+    },
+    "metadata_updated": 1798821793
+  },
+  "movie:9852": {
+    "fingerprint": [
+      "İstanbul Kanatlarımın Altında",
+      1996,
+      "3eOvoCVTawMjBYJsieG5EfBTl7C.jpg"
+    ],
+    "tmdb_id": 103790,
+    "checked": 1798821793,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/3eOvoCVTawMjBYJsieG5EfBTl7C.jpg",
+      "backdrop_path": "/eYUgRLKh8Nt8U88wQtAAmqNGFco.jpg",
+      "rating": 6.6,
+      "vote_count": 42,
+      "overview": "17. yüzyıl İstanbul'unda, IV. Murat döneminde geçen ve Osmanlı İmparatorluğu'nun güçlü günlerinden kesitler sunan filmde Hezarfen Ahmet Çelebi, Lagari Çelebi, Bekri Mustafa ve Evliya Çelebi insanların uçmasını sağlamaya yönelik araştırmalar yapan dört yakın arkadaştır. Osmanlı İmparatorluğu ile İtalyanlar arasındaki bir deniz muharebesinde, Akdeniz'de ele geçirilen bir gemi İstanbul'a getirilir. Öldürülen kaptanın yaralı olarak tutsak edilen genç ve güzel kızı Francesca da Hezarfen Ahmet Çelebi'nin kölesi olur. Francesca, Roma'dayken Leonardo Da Vinci'nin eserlerinin şifresini çözmeye çalışmıştır ve kendisini tedavi eden Hezarfen'e, uçmanın sırrını çözmek için yardım eder.",
+      "genres": [
+        "Macera",
+        "Tarih",
+        "Dram"
+      ]
+    },
+    "metadata_updated": 1798821793
+  },
+  "movie:9854": {
+    "fingerprint": [
+      "Saroyanland",
+      2013,
+      "zk36DXXhieeIGeN0wtmbGnkF8fZ.jpg"
+    ],
+    "tmdb_id": 287023,
+    "checked": 1798821793,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/zk36DXXhieeIGeN0wtmbGnkF8fZ.jpg",
+      "backdrop_path": "/hLhYkrpvgcHaGkqnVMlwxLEMrAv.jpg",
+      "rating": 6.5,
+      "vote_count": 4,
+      "overview": "Bitlis'ten sürgün edilen bir ailenin çocuğu olarak hayata Amerika'da merhaba diyen ünlü yazar William Saroyan, her zaman özlem duyduğu ancak hiç göremediği memleketini tanımak üzere Anadolu'ya bir yolculuk yapar. 1964 yılında Bitlis'e varmasıyla son bulan bu yolculuk yazarın her zaman hayalini kurduğu ve anlatmaktan geri durmadığı köklerini gerçek anlamda tanıdığı bir sürece dönüşür.",
+      "genres": [
+        "Belgesel"
+      ]
+    },
+    "metadata_updated": 1798821793
+  },
+  "movie:9848": {
+    "fingerprint": [
+      "Melt My Heart This Christmas",
+      2026,
+      "10RrWFTCWL01PG2cDOQBEY0GojR.jpg"
+    ],
+    "tmdb_id": 1547917,
+    "checked": 1798821793,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/10RrWFTCWL01PG2cDOQBEY0GojR.jpg",
+      "backdrop_path": "/3JfxTr2JW8UOaTHXsyUGKItpt92.jpg",
+      "rating": 6.0,
+      "vote_count": 1,
+      "overview": "",
+      "genres": [
+        "Romantik",
+        "TV film",
+        "Komedi"
+      ]
+    },
+    "metadata_updated": 1798821793
   }
 }
