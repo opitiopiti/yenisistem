@@ -395043,5 +395043,47 @@
       ]
     },
     "metadata_updated": 1798821793
+  },
+  "tv:18915": {
+    "fingerprint": [
+      "The Twin",
+      2027,
+      "7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg"
+    ],
+    "tmdb_id": 249037,
+    "checked": 1798830875,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+      "backdrop_path": "/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
+      "rating": 8.2,
+      "vote_count": 8,
+      "overview": "Trajik bir kazanın ardından çaresiz kalan bir adam, uzun zamandır görüşmediği ikiz kardeşiyle karısından yardım ister ancak bu, yıkıcı bir olaylar zincirini tetikler.",
+      "genres": [
+        "Suç",
+        "Dram"
+      ]
+    },
+    "metadata_updated": 1798830875
+  },
+  "tv:18914": {
+    "fingerprint": [
+      "The Final-Boss Prince Is Somehow Obsessed With the Chubby Villainess: Reincarnated Me (2027) İNGİLİZCE",
+      null,
+      "image.php"
+    ],
+    "tmdb_id": null,
+    "checked": 1798830876,
+    "match_version": 3
+  },
+  "tv:18913": {
+    "fingerprint": [
+      "In A World Full of Zombies I'M the Only One Who Doesn'T Get Attacked (2027) İNGİLİZCE",
+      null,
+      "image.php"
+    ],
+    "tmdb_id": null,
+    "checked": 1798830876,
+    "match_version": 3
   }
 }
