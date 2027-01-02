@@ -58400,8 +58400,8 @@
   "13407": {
     "name": "The Flower Girl (2026)",
     "last_season": 1,
-    "last_episode": 11,
-    "last_modified": 1797724399
+    "last_episode": 13,
+    "last_modified": 1798902616
   },
   "13485": {
     "name": "The Flower Girl (2026) TR",
@@ -59330,8 +59330,8 @@
   "16613": {
     "name": "Spare Me, Great Lord! 3 (2026) İNGİLİZCE",
     "last_season": 1,
-    "last_episode": 15,
-    "last_modified": 1798300939
+    "last_episode": 16,
+    "last_modified": 1798902616
   },
   "16614": {
     "name": "Hide and See! (2026)",
@@ -60046,5 +60046,17 @@
     "last_season": 1,
     "last_episode": 4,
     "last_modified": 1798866576
+  },
+  "19063": {
+    "name": "The Cat and the Dragon (2026) İNGİLİZCE",
+    "last_season": 1,
+    "last_episode": 12,
+    "last_modified": 1798902616
+  },
+  "19064": {
+    "name": "The Cat and the Dragon 2 (2027) İNGİLİZCE",
+    "last_season": 1,
+    "last_episode": 1,
+    "last_modified": 1798902616
   }
 }
