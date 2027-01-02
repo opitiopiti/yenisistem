@@ -29,7 +29,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/opitiopiti/m3ufile/main/sabitm3u/ulusalkanallar.m3u",
-    "enabled": true
+    "enabled": false
   },
   {
     "url": "https://raw.githubusercontent.com/opitiopiti/m3ufile/main/sabitm3u/tabiispor.m3u",
