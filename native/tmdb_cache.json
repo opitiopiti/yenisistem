@@ -395169,5 +395169,25 @@
       ]
     },
     "metadata_updated": 1798866672
+  },
+  "tv:19063": {
+    "fingerprint": [
+      "The Cat and the Dragon (2026) İNGİLİZCE",
+      null,
+      "image.php"
+    ],
+    "tmdb_id": null,
+    "checked": 1798902713,
+    "match_version": 3
+  },
+  "tv:19064": {
+    "fingerprint": [
+      "The Cat and the Dragon 2 (2027) İNGİLİZCE",
+      null,
+      "image.php"
+    ],
+    "tmdb_id": null,
+    "checked": 1798902713,
+    "match_version": 3
   }
 }
