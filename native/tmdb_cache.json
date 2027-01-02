@@ -395085,5 +395085,89 @@
     "tmdb_id": null,
     "checked": 1798830876,
     "match_version": 3
+  },
+  "tv:18988": {
+    "fingerprint": [
+      "Hamal",
+      2026,
+      "hamal-poster.jpg"
+    ],
+    "tmdb_id": 337982,
+    "checked": 1798866672,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/4K6bmnrPDRlEYL2eC1RDVeEm4TF.jpg",
+      "backdrop_path": "/v79tzKpUVePmkv1xtNoutTGAiJr.jpg",
+      "rating": 0.0,
+      "vote_count": 0,
+      "overview": "Hamal Kemal (Oktay Kaynarca) yıllardır Eminönü'nde ustası Derviş (Erdal Özyağcılar) ve hamal arkadaşları Son Kafile ile yük taşır. Ancak sırtındaki asıl yük, dünyanın onu Kemal olarak bildiği günlerden kalan büyük bir günahın ağırlığıdır. Ani bir ölüm, Kemal'i çıktığı karanlığın içine yeniden çağırır.",
+      "genres": [
+        "Dram"
+      ]
+    },
+    "metadata_updated": 1798866672
+  },
+  "tv:18989": {
+    "fingerprint": [
+      "Decade of Devotion",
+      2026,
+      "2FRZ3wLbYaKz1pVrLrWOMWOFQ0k.jpg"
+    ],
+    "tmdb_id": 345315,
+    "checked": 1798866672,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/2FRZ3wLbYaKz1pVrLrWOMWOFQ0k.jpg",
+      "backdrop_path": "/vDCAfp6wpIY7NO2nati7dY7uxcZ.jpg",
+      "rating": 4.0,
+      "vote_count": 1,
+      "overview": "",
+      "genres": [
+        "Dram"
+      ]
+    },
+    "metadata_updated": 1798866672
+  },
+  "tv:18991": {
+    "fingerprint": [
+      "We Live in Nanjing",
+      2026,
+      "iE38sP4dLeWktFfdaKtKZ2KUyBP.jpg"
+    ],
+    "tmdb_id": 290897,
+    "checked": 1798866672,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/bw4n4eRzlDUzsfI6EeViuhZNPcb.jpg",
+      "backdrop_path": "/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
+      "rating": 8.7,
+      "vote_count": 3,
+      "overview": "",
+      "genres": [
+        "Bilim Kurgu & Fantazi"
+      ]
+    },
+    "metadata_updated": 1798866672
+  },
+  "tv:18990": {
+    "fingerprint": [
+      "What the Heart Wants",
+      2026,
+      "fOzrxUUfcng8E4qG1TN8B1lleaa.jpg"
+    ],
+    "tmdb_id": 346567,
+    "checked": 1798866672,
+    "match_version": 3,
+    "metadata": {
+      "poster_path": "/fOzrxUUfcng8E4qG1TN8B1lleaa.jpg",
+      "backdrop_path": "/swHY5aWgMIkM3Jrq7t26UuTXbXm.jpg",
+      "rating": 0.0,
+      "vote_count": 0,
+      "overview": "",
+      "genres": [
+        "Dram"
+      ]
+    },
+    "metadata_updated": 1798866672
   }
 }
